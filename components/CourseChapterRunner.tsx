@@ -6,7 +6,8 @@ import { HandGuide } from "./HandGuide";
 import { TypingGame } from "./TypingGame";
 import { sound } from "@/lib/audio";
 import { recordCourseChapterAttempt } from "@/lib/storage";
-import type { CourseChapter, CourseActivityType, UserProfile, UserSettings, MiniGameConfig } from "@/lib/types";
+import { useAutoScrollPrompt } from "@/lib/useAutoScrollPrompt";
+import type { CourseChapter, CourseActivityType, UserProfile, UserSettings } from "@/lib/types";
 
 type CourseChapterRunnerProps = {
   chapter: CourseChapter;
@@ -48,7 +49,7 @@ export function CourseChapterRunner({
     const { updatedProfile } = recordCourseChapterAttempt(
       chapter.id,
       "mini-game",
-      0,
+      score,
       accuracy,
       0,
       0,
@@ -56,8 +57,10 @@ export function CourseChapterRunner({
       0,
       {}
     );
-    onChapterCompleted(updatedProfile);
-    setFinalStats({ wpm: 0, accuracy });
+    if (completed) {
+      onChapterCompleted(updatedProfile);
+    }
+    setFinalStats({ wpm: score, accuracy });
     goToNextActivity();
   };
 
@@ -72,6 +75,22 @@ export function CourseChapterRunner({
           <div className="runner-lesson-meta">
             <span className="lesson-badge">Phase {phaseNumber} — Ch {chapter.chapterNumber}</span>
             <h1 className="lesson-title">{chapter.title}</h1>
+          </div>
+        </div>
+        <div className="runner-header-right">
+          <div className="runner-chapter-progress">
+            <div className="runner-progress-labels">
+              <span className="progress-step-text">Step {currentStepIndex + 1} of {ACTIVITIES_FLOW.length}</span>
+              <span className="progress-percent-text">
+                {Math.round((currentStepIndex / (ACTIVITIES_FLOW.length - 1)) * 100)}%
+              </span>
+            </div>
+            <div className="chapter-progress-track">
+              <div
+                className="chapter-progress-fill fill-in-progress"
+                style={{ width: `${Math.round((currentStepIndex / (ACTIVITIES_FLOW.length - 1)) * 100)}%` }}
+              />
+            </div>
           </div>
         </div>
       </header>
@@ -167,6 +186,11 @@ export function CourseChapterRunner({
               <p className="celebration-subtitle">
                 You have completed Phase {phaseNumber}, Chapter {chapter.chapterNumber}: {chapter.title}.
               </p>
+              {finalStats && (
+                <div className="success-stats" style={{ marginTop: "16px", justifyContent: "center" }}>
+                  <span>Accuracy: <strong>{finalStats.accuracy}%</strong></span>
+                </div>
+              )}
             </div>
 
             <div className="result-action-buttons">
@@ -197,7 +221,7 @@ function CourseDrillActivity({
   onComplete,
 }: {
   activityName: string;
-  activityType: string;
+  activityType: CourseActivityType;
   textContent: string;
   targetKeys: string[];
   chapterId: string;
@@ -212,6 +236,7 @@ function CourseDrillActivity({
   const [keyMistakes, setKeyMistakes] = useState<Record<number, boolean>>({});
   const keyStatsMap = useRef<Record<string, { correct: number; errors: number }>>({});
   const [isDone, setIsDone] = useState(false);
+  const promptRef = useAutoScrollPrompt(input.length);
 
   useEffect(() => {
     if (!startedAt || isDone) return;
@@ -333,7 +358,25 @@ function CourseDrillActivity({
         </p>
       </div>
 
-      <div className="prompt-display-box">
+      {/* Real-time Typing Progress Bar */}
+      <div className="drill-live-progress-container">
+        <div className="drill-live-progress-header">
+          <span className="drill-progress-label">Typing Progress</span>
+          <span className="drill-progress-stats">
+            <strong>{targetText.length > 0 ? Math.round((Math.min(input.length, targetText.length) / targetText.length) * 100) : 0}%</strong> ({Math.min(input.length, targetText.length)} / {targetText.length} chars)
+          </span>
+        </div>
+        <div className="chapter-progress-track">
+          <div
+            className="chapter-progress-fill fill-drill-live"
+            style={{
+              width: `${targetText.length > 0 ? Math.round((Math.min(input.length, targetText.length) / targetText.length) * 100) : 0}%`,
+            }}
+          />
+        </div>
+      </div>
+
+      <div className="prompt-display-box" ref={promptRef}>
         <div className="char-stream">
           {targetText.split("").map((c, i) => {
             let cls = "char-pending";
@@ -344,7 +387,7 @@ function CourseDrillActivity({
             }
             return (
               <span key={i} className={`char-node ${cls}`}>
-                {c === " " ? " " : c}
+                {c === " " ? "\u00A0" : c}
               </span>
             );
           })}

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { computeLevel, defaultProfile } from "./storage";
 import { lessonsData } from "./lessonsData";
+import { coursePhases } from "./courseData";
 
 describe("Course & Storage System", () => {
   it("initializes 13 lessons with lesson 1 unlocked", () => {
@@ -31,4 +32,30 @@ describe("Course & Storage System", () => {
       expect(l.skillsTest.prompt.length).toBeGreaterThan(0);
     });
   });
+
+  it("verifies that all 44 chapters only contain characters from their active targetKeys", () => {
+    let totalChapters = 0;
+    coursePhases.forEach((phase) => {
+      phase.chapters.forEach((chapter) => {
+        totalChapters++;
+        const allowed = new Set([...chapter.targetKeys.map((k) => k.toLowerCase()), " "]);
+
+        const checkText = (text: string, source: string) => {
+          for (const char of text) {
+            expect(
+              allowed.has(char.toLowerCase()),
+              `Unauthorized char '${char}' in ${chapter.id} (${source}). Allowed: [${chapter.targetKeys.join(",")}]`
+            ).toBe(true);
+          }
+        };
+
+        chapter.wordDrill.forEach((w) => checkText(w, "wordDrill"));
+        chapter.sentenceDrill.forEach((s) => checkText(s, "sentenceDrill"));
+        chapter.paragraphDrill.forEach((p) => checkText(p, "paragraphDrill"));
+        chapter.miniGameWords.forEach((m) => checkText(m, "miniGameWords"));
+      });
+    });
+    expect(totalChapters).toBe(44);
+  });
 });
+

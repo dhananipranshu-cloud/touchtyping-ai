@@ -870,24 +870,34 @@ body {
 
 /* Prompt Box */
 .prompt-display-box {
-  background: #f8fafc;
+  background: #ffffff;
   border: 2px solid #e2e8f0;
   border-radius: var(--radius-md);
-  padding: 24px;
-  min-height: 110px;
+  padding: 20px 28px;
+  min-height: 80px;
+  max-height: 120px;
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   font-family: var(--font-mono);
-  font-size: 22px;
+  font-size: 26px;
   line-height: 1.6;
   letter-spacing: 0.04em;
   user-select: none;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  position: relative;
+  scrollbar-width: none;
+}
+
+.prompt-display-box::-webkit-scrollbar {
+  display: none;
 }
 
 .char-stream {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 0;
   align-items: center;
 }
@@ -900,28 +910,33 @@ body {
 }
 
 .char-pending {
-  color: #94a3b8;
+  color: #64748b;
 }
 
 .char-current {
-  background-color: #3b82f6;
-  color: #fff !important;
-  border-radius: 4px;
-  animation: pulseCaret 1s infinite alternate;
+  border-left: 3px solid #2563eb;
+  color: #0f172a !important;
+  font-weight: 700;
+  margin-left: -1px;
+  padding-left: 2px;
+  animation: blinkCaret 0.7s step-end infinite;
 }
 
-@keyframes pulseCaret {
-  from { box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.6); }
-  to { box-shadow: 0 0 0 6px rgba(59, 130, 246, 0); }
+@keyframes blinkCaret {
+  0%, 100% { border-left-color: #2563eb; }
+  50% { border-left-color: transparent; }
 }
 
 .char-correct {
   color: #10b981;
+  font-weight: 600;
 }
 
 .char-wrong {
   color: #fff;
   background-color: #ef4444;
+  border-radius: 3px;
+  font-weight: 600;
 }
 
 /* New Keys Feature Highlight */
@@ -989,16 +1004,16 @@ body {
 }
 
 /* ==========================================================================
-   Virtual Keyboard & Finger Guidance
+   Virtual Keyboard & Finger Guidance - Mechanical Theme
    ========================================================================== */
 .virtual-keyboard {
-  background: #0f172a;
+  background: linear-gradient(180deg, #1a1a2e 0%, #16213e 100%);
   padding: 18px;
   border-radius: var(--radius-lg);
   display: flex;
   flex-direction: column;
   gap: 6px;
-  box-shadow: inset 0 2px 4px rgba(0,0,0,0.5), 0 10px 25px -5px rgba(0,0,0,0.3);
+  box-shadow: inset 0 2px 8px rgba(0,0,0,0.6), 0 12px 30px -5px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.05);
   user-select: none;
   max-width: 900px;
   margin: 0 auto;
@@ -1012,57 +1027,64 @@ body {
 }
 
 .vk-key {
-  height: 46px;
-  min-width: 44px;
+  height: 48px;
+  min-width: 46px;
   flex: 1;
-  background: #1e293b;
-  border: 1px solid #334155;
+  background: linear-gradient(180deg, #374151 0%, #1f2937 100%);
+  border: 1px solid #4b5563;
+  border-bottom: 4px solid #111827;
   border-radius: var(--radius-sm);
-  color: #f8fafc;
+  color: #f1f5f9;
   font-family: var(--font-mono);
-  font-size: 13.5px;
-  font-weight: 600;
+  font-size: 14px;
+  font-weight: 700;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   position: relative;
   cursor: pointer;
-  box-shadow: 0 3px 0 #0f172a;
+  box-shadow: 0 5px 0 #0a0a0f, 0 8px 12px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.1);
   transition: all 0.08s ease;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.3);
 }
 
 .vk-key:hover {
-  background: #334155;
+  background: linear-gradient(180deg, #4b5563 0%, #374151 100%);
 }
 
 .vk-key:active, .key-pressed {
-  transform: translateY(2px);
-  box-shadow: 0 1px 0 #0f172a !important;
-  background: #3b82f6 !important;
+  transform: translateY(4px);
+  border-bottom-width: 1px;
+  box-shadow: 0 1px 0 #0a0a0f !important;
+  background: linear-gradient(180deg, #6366f1 0%, #4f46e5 100%) !important;
 }
 
 .key-active {
-  background: linear-gradient(180deg, #2563eb 0%, #1d4ed8 100%) !important;
-  border-color: #60a5fa !important;
+  background: linear-gradient(180deg, #10b981 0%, #059669 100%) !important;
+  border-color: #34d399 !important;
+  border-bottom-color: #047857 !important;
   color: #ffffff !important;
-  box-shadow: 0 0 16px rgba(59, 130, 246, 0.8), 0 3px 0 #1e3a8a !important;
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.7), 0 5px 0 #065f46 !important;
   transform: translateY(-2px);
   font-weight: 800;
+  text-shadow: 0 0 8px rgba(255,255,255,0.5);
 }
 
 .active-glow-dot {
   position: absolute;
-  bottom: 4px;
-  width: 4px;
-  height: 4px;
+  bottom: 5px;
+  width: 5px;
+  height: 5px;
   border-radius: var(--radius-full);
-  background: #fff;
-  box-shadow: 0 0 6px #fff;
+  background: #facc15;
+  box-shadow: 0 0 8px #facc15;
 }
 
 .key-target {
-  border-color: var(--primary) !important;
+  border-color: #f59e0b !important;
+  border-bottom-color: #92400e !important;
+  box-shadow: 0 5px 0 #78350f, 0 0 10px rgba(245, 158, 11, 0.3) !important;
 }
 
 .tactile-bump {
@@ -1070,7 +1092,7 @@ body {
   bottom: 6px;
   width: 14px;
   height: 3px;
-  background: #94a3b8;
+  background: rgba(255,255,255,0.3);
   border-radius: 2px;
 }
 
@@ -1099,6 +1121,9 @@ body {
 .special-key {
   font-size: 11px;
   color: #94a3b8;
+  background: linear-gradient(180deg, #1f2937 0%, #111827 100%) !important;
+  border-color: #374151 !important;
+  border-bottom-color: #030712 !important;
 }
 
 /* Hand Guide Visualizer */
@@ -2206,3 +2231,121 @@ body {
     grid-template-columns: 1fr 1fr;
   }
 }
+
+/* ==========================================================================
+   Chapter & Activity Progress Bars
+   ========================================================================== */
+.chapter-progress-bar-wrap {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+}
+
+.chapter-progress-track {
+  width: 100%;
+  height: 6px;
+  background: #e2e8f0;
+  border-radius: 9999px;
+  overflow: hidden;
+  position: relative;
+}
+
+.chapter-progress-fill {
+  height: 100%;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #3b82f6 0%, #2563eb 100%);
+  transition: width 0.25s ease-out;
+}
+
+.chapter-progress-fill.fill-completed {
+  background: linear-gradient(90deg, #10b981 0%, #059669 100%);
+}
+
+.chapter-progress-fill.fill-in-progress {
+  background: linear-gradient(90deg, #f59e0b 0%, #d97706 100%);
+}
+
+.chapter-progress-fill.fill-drill-live {
+  background: linear-gradient(90deg, #3b82f6 0%, #10b981 100%);
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.4);
+}
+
+.chapter-progress-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.phase-progress-summary {
+  background: #f8fafc;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.phase-progress-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.phase-progress-info strong {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.runner-header-right {
+  display: flex;
+  align-items: center;
+  min-width: 220px;
+}
+
+.runner-chapter-progress {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.runner-progress-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.progress-percent-text {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.drill-live-progress-container {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.drill-live-progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+.drill-progress-stats strong {
+  color: var(--primary);
+  font-size: 13px;
+}
+

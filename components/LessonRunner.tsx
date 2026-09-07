@@ -6,6 +6,7 @@ import { HandGuide } from "./HandGuide";
 import { TypingGame } from "./TypingGame";
 import { sound } from "@/lib/audio";
 import { recordAttemptAndUpdateProfile } from "@/lib/storage";
+import { useAutoScrollPrompt } from "@/lib/useAutoScrollPrompt";
 import type { ActivityType, Lesson, TypingAttemptRecord, UserProfile, UserSettings } from "@/lib/types";
 
 type LessonRunnerProps = {
@@ -69,6 +70,22 @@ export function LessonRunner({
           <div className="runner-lesson-meta">
             <span className="lesson-badge">{lesson.eyebrow}</span>
             <h1 className="lesson-title">{lesson.title}</h1>
+          </div>
+        </div>
+        <div className="runner-header-right">
+          <div className="runner-chapter-progress">
+            <div className="runner-progress-labels">
+              <span className="progress-step-text">Step {currentStepIndex + 1} of {ACTIVITIES_FLOW.length}</span>
+              <span className="progress-percent-text">
+                {Math.round((currentStepIndex / (ACTIVITIES_FLOW.length - 1)) * 100)}%
+              </span>
+            </div>
+            <div className="chapter-progress-track">
+              <div
+                className="chapter-progress-fill fill-in-progress"
+                style={{ width: `${Math.round((currentStepIndex / (ACTIVITIES_FLOW.length - 1)) * 100)}%` }}
+              />
+            </div>
           </div>
         </div>
       </header>
@@ -263,6 +280,7 @@ function NewKeysActivity({
   const [input, setInput] = useState("");
   const [pressedKey, setPressedKey] = useState<string | null>(null);
   const [isDone, setIsDone] = useState(false);
+  const promptRef = useAutoScrollPrompt(input.length);
 
   const handleKeyPress = useCallback(
     (key: string) => {
@@ -345,7 +363,25 @@ function NewKeysActivity({
         </div>
       )}
 
-      <div className="prompt-display-box">
+      {/* Real-time Typing Progress Bar */}
+      <div className="drill-live-progress-container">
+        <div className="drill-live-progress-header">
+          <span className="drill-progress-label">Typing Progress</span>
+          <span className="drill-progress-stats">
+            <strong>{targetText.length > 0 ? Math.round((Math.min(input.length, targetText.length) / targetText.length) * 100) : 0}%</strong> ({Math.min(input.length, targetText.length)} / {targetText.length} chars)
+          </span>
+        </div>
+        <div className="chapter-progress-track">
+          <div
+            className="chapter-progress-fill fill-drill-live"
+            style={{
+              width: `${targetText.length > 0 ? Math.round((Math.min(input.length, targetText.length) / targetText.length) * 100) : 0}%`,
+            }}
+          />
+        </div>
+      </div>
+
+      <div className="prompt-display-box" ref={promptRef}>
         <div className="char-stream">
           {targetText.split("").map((c, i) => {
             let cls = "char-pending";
@@ -356,7 +392,7 @@ function NewKeysActivity({
             }
             return (
               <span key={i} className={`char-node ${cls}`}>
-                {c === " " ? "␣" : c}
+                {c === " " ? "\u00A0" : c}
               </span>
             );
           })}
@@ -415,6 +451,7 @@ function GenericDrillActivity({
   const [keyMistakes, setKeyMistakes] = useState<Record<number, boolean>>({});
   const keyStatsMap = useRef<Record<string, { correct: number; errors: number }>>({});
   const [isDone, setIsDone] = useState(false);
+  const promptRef = useAutoScrollPrompt(input.length);
 
   useEffect(() => {
     if (!startedAt || isDone) return;
@@ -540,7 +577,25 @@ function GenericDrillActivity({
         </p>
       </div>
 
-      <div className="prompt-display-box">
+      {/* Real-time Typing Progress Bar */}
+      <div className="drill-live-progress-container">
+        <div className="drill-live-progress-header">
+          <span className="drill-progress-label">Typing Progress</span>
+          <span className="drill-progress-stats">
+            <strong>{targetText.length > 0 ? Math.round((Math.min(input.length, targetText.length) / targetText.length) * 100) : 0}%</strong> ({Math.min(input.length, targetText.length)} / {targetText.length} chars)
+          </span>
+        </div>
+        <div className="chapter-progress-track">
+          <div
+            className="chapter-progress-fill fill-drill-live"
+            style={{
+              width: `${targetText.length > 0 ? Math.round((Math.min(input.length, targetText.length) / targetText.length) * 100) : 0}%`,
+            }}
+          />
+        </div>
+      </div>
+
+      <div className="prompt-display-box" ref={promptRef}>
         <div className="char-stream">
           {targetText.split("").map((c, i) => {
             let cls = "char-pending";
@@ -551,7 +606,7 @@ function GenericDrillActivity({
             }
             return (
               <span key={i} className={`char-node ${cls}`}>
-                {c === " " ? " " : c}
+                {c === " " ? "\u00A0" : c}
               </span>
             );
           })}
@@ -603,6 +658,7 @@ function SkillsTestActivity({
   const [keyMistakes, setKeyMistakes] = useState<Record<number, boolean>>({});
   const keyStatsMap = useRef<Record<string, { correct: number; errors: number }>>({});
   const [isDone, setIsDone] = useState(false);
+  const promptRef = useAutoScrollPrompt(input.length);
 
   const finishTest = useCallback(() => {
     if (isDone) return;
@@ -725,7 +781,25 @@ function SkillsTestActivity({
         </div>
       </div>
 
-      <div className="prompt-display-box test-prompt">
+      {/* Real-time Typing Progress Bar */}
+      <div className="drill-live-progress-container">
+        <div className="drill-live-progress-header">
+          <span className="drill-progress-label">Test Completion</span>
+          <span className="drill-progress-stats">
+            <strong>{targetText.length > 0 ? Math.round((Math.min(input.length, targetText.length) / targetText.length) * 100) : 0}%</strong> ({Math.min(input.length, targetText.length)} / {targetText.length} chars)
+          </span>
+        </div>
+        <div className="chapter-progress-track">
+          <div
+            className="chapter-progress-fill fill-drill-live"
+            style={{
+              width: `${targetText.length > 0 ? Math.round((Math.min(input.length, targetText.length) / targetText.length) * 100) : 0}%`,
+            }}
+          />
+        </div>
+      </div>
+
+      <div className="prompt-display-box test-prompt" ref={promptRef}>
         <div className="char-stream">
           {targetText.split("").map((c, i) => {
             let cls = "char-pending";
@@ -736,7 +810,7 @@ function SkillsTestActivity({
             }
             return (
               <span key={i} className={`char-node ${cls}`}>
-                {c === " " ? " " : c}
+                {c === " " ? "\u00A0" : c}
               </span>
             );
           })}

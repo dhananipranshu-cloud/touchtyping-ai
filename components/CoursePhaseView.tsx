@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { coursePhases, COURSE_TITLE, COURSE_DESCRIPTION, TOTAL_PHASES, CHAPTERS_PER_PHASE } from "@/lib/courseData";
-import type { CoursePhase, CourseChapter, CourseChapterProgress, UserProfile } from "@/lib/types";
+import type { CourseChapter, CourseChapterProgress, UserProfile } from "@/lib/types";
 
 type CoursePhaseViewProps = {
   profile: UserProfile;
@@ -112,6 +112,25 @@ export function CoursePhaseView({ profile, onStartChapter }: CoursePhaseViewProp
           </div>
         </div>
 
+        {/* Phase Progress Summary */}
+        {(() => {
+          const phaseCompletedChapters = selectedPhase.chapters.filter(
+            (c) => profile.courseChapters[c.id]?.status === "completed"
+          ).length;
+          const phasePercent = Math.round((phaseCompletedChapters / selectedPhase.chapters.length) * 100);
+          return (
+            <div className="phase-progress-summary">
+              <div className="phase-progress-info">
+                <span>Phase Progress</span>
+                <strong>{phaseCompletedChapters} / {selectedPhase.chapters.length} Chapters Completed ({phasePercent}%)</strong>
+              </div>
+              <div className="chapter-progress-track">
+                <div className="chapter-progress-fill fill-completed" style={{ width: `${phasePercent}%` }} />
+              </div>
+            </div>
+          );
+        })()}
+
         {/* Chapters Grid */}
         <div className="lesson-activities-panel">
           <h3 className="activities-heading">Chapters ({CHAPTERS_PER_PHASE} per Phase)</h3>
@@ -139,6 +158,9 @@ export function CoursePhaseView({ profile, onStartChapter }: CoursePhaseViewProp
               else if (isInProgress) statusLabel = "In Progress";
               else if (!isLocked) statusLabel = "Ready";
 
+              const completedActivitiesCount = chProgress.completedActivities.length;
+              const chapterPercent = isCompleted ? 100 : Math.round((completedActivitiesCount / 4) * 100);
+
               return (
                 <div
                   key={chapter.id}
@@ -149,13 +171,32 @@ export function CoursePhaseView({ profile, onStartChapter }: CoursePhaseViewProp
                 >
                   <div className="step-left">
                     <span className="step-icon">{statusIcon}</span>
-                    <div>
+                    <div style={{ width: "100%" }}>
                       <span className="step-name">Ch {chapter.chapterNumber}: {chapter.title}</span>
                       <span className="step-description">{chapter.description}</span>
+                      <div className="chapter-progress-bar-wrap">
+                        <div className="chapter-progress-track">
+                          <div
+                            className={`chapter-progress-fill ${
+                              isCompleted ? "fill-completed" : isInProgress ? "fill-in-progress" : ""
+                            }`}
+                            style={{ width: `${chapterPercent}%` }}
+                          />
+                        </div>
+                        <span className="chapter-progress-label">
+                          {isCompleted
+                            ? "Completed (100%) • 4/4 activities"
+                            : isInProgress
+                            ? `In Progress (${chapterPercent}%) • ${completedActivitiesCount}/4 activities`
+                            : isLocked
+                            ? "Locked"
+                            : "Ready • 0/4 activities"}
+                        </span>
+                      </div>
                     </div>
                   </div>
                   <div className="step-right">
-                    <span className="step-status-marker">
+                    <span className="step-status-marker" title={statusLabel} aria-label={statusLabel}>
                       {isLocked ? "🔒" : isCompleted ? "✓ Done" : "▶ Start"}
                     </span>
                     {chProgress.bestWpm > 0 && (

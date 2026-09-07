@@ -5,6 +5,7 @@ import { VirtualKeyboard } from "./VirtualKeyboard";
 import { HandGuide } from "./HandGuide";
 import { sound } from "@/lib/audio";
 import { recordAttemptAndUpdateProfile } from "@/lib/storage";
+import { useAutoScrollPrompt } from "@/lib/useAutoScrollPrompt";
 import type { TypingAttemptRecord, UserProfile, UserSettings } from "@/lib/types";
 
 type TestsViewProps = {
@@ -33,6 +34,7 @@ export function TestsView({ settings, onUpdateProfile }: TestsViewProps) {
   const [keyMistakes, setKeyMistakes] = useState<Record<number, boolean>>({});
   const keyStatsMap = useRef<Record<string, { correct: number; errors: number }>>({});
   const testText = TEST_TEXTS[0];
+  const promptRef = useAutoScrollPrompt(input.length);
 
   const [testResult, setTestResult] = useState<TypingAttemptRecord | null>(null);
 
@@ -225,7 +227,7 @@ export function TestsView({ settings, onUpdateProfile }: TestsViewProps) {
             </div>
           </div>
 
-          <div className="prompt-display-box test-stream-box">
+          <div className="prompt-display-box test-stream-box" ref={promptRef}>
             <div className="char-stream">
               {testText.split("").map((c, i) => {
                 let cls = "char-pending";
@@ -236,7 +238,7 @@ export function TestsView({ settings, onUpdateProfile }: TestsViewProps) {
                 }
                 return (
                   <span key={i} className={`char-node ${cls}`}>
-                    {c === " " ? " " : c}
+                    {c === " " ? "\u00A0" : c}
                   </span>
                 );
               })}

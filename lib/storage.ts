@@ -1,4 +1,4 @@
-import type { Achievement, CourseChapterProgress, LessonProgress, TypingAttemptRecord, UserProfile, UserSettings } from "./types";
+import type { Achievement, ActivityType, CourseActivityType, CourseChapterActivityType, CourseChapterProgress, LessonProgress, TypingAttemptRecord, UserProfile, UserSettings } from "./types";
 import { lessonsData } from "./lessonsData";
 import { coursePhases } from "./courseData";
 
@@ -183,7 +183,12 @@ export function recordAttemptAndUpdateProfile(
   else if (attempt.accuracy >= 94) stars = Math.max(stars, 2);
   else if (attempt.accuracy >= 90) stars = Math.max(stars, 1);
 
-  const completedActivities = Array.from(new Set([...lessonProgress.completedActivities, attempt.activityType]));
+  const isLessonActivity = (type: string): type is ActivityType =>
+    ["tips", "new-keys", "warmup", "words", "sentences", "paragraph", "interactive", "game", "test", "result"].includes(type);
+
+  const completedActivities: ActivityType[] = isLessonActivity(attempt.activityType)
+    ? Array.from(new Set([...lessonProgress.completedActivities, attempt.activityType]))
+    : lessonProgress.completedActivities;
   
   // Is lesson completed?
   const isLessonComplete = attempt.activityType === "test" && attempt.accuracy >= 90;
@@ -282,7 +287,7 @@ export function recordAttemptAndUpdateProfile(
 
 export function recordCourseChapterAttempt(
   chapterId: string,
-  activityType: string,
+  activityType: CourseActivityType,
   wpm: number,
   accuracy: number,
   errors: number,
@@ -331,7 +336,10 @@ export function recordCourseChapterAttempt(
   else if (accuracy >= 94) stars = Math.max(stars, 2);
   else if (accuracy >= 90) stars = Math.max(stars, 1);
 
-  const completedActivities = Array.from(new Set([...chapterProgress.completedActivities, activityType as any]));
+  const completedActivities: CourseChapterActivityType[] =
+    activityType !== "result"
+      ? Array.from(new Set([...chapterProgress.completedActivities, activityType]))
+      : chapterProgress.completedActivities;
 
   // Find the chapter and determine if completed
   let isChapterComplete = false;
@@ -407,7 +415,7 @@ export function recordCourseChapterAttempt(
       {
         id: `${Date.now()}`,
         lessonNumber: 0,
-        activityType: activityType as any,
+        activityType,
         wpm,
         accuracy,
         errors,

@@ -157,6 +157,32 @@ export function CourseDashboard({ profile, onStartLesson }: CourseDashboardProps
           </div>
         </div>
 
+        {/* Lesson Progress Summary */}
+        <div className="phase-progress-summary">
+          <div className="phase-progress-info">
+            <span>Lesson Progress</span>
+            <strong>
+              {isCompleted
+                ? "Completed (100%) • 10/10 Steps"
+                : `${lessonProgress.completedActivities.length} / ${ACTIVITY_LABELS.length} Steps Completed (${
+                    Math.round((lessonProgress.completedActivities.length / ACTIVITY_LABELS.length) * 100)
+                  }%)`}
+            </strong>
+          </div>
+          <div className="chapter-progress-track">
+            <div
+              className={`chapter-progress-fill ${isCompleted ? "fill-completed" : "fill-in-progress"}`}
+              style={{
+                width: `${
+                  isCompleted
+                    ? 100
+                    : Math.round((lessonProgress.completedActivities.length / ACTIVITY_LABELS.length) * 100)
+                }%`,
+              }}
+            />
+          </div>
+        </div>
+
         {/* 10-Step Activities List with Completion Indicators */}
         <div className="lesson-activities-panel">
           <h3 className="activities-heading">Lesson Activities (10 Steps)</h3>

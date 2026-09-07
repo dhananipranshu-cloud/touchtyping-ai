@@ -97,7 +97,7 @@ export type KeyStat = {
 export type TypingAttemptRecord = {
   id: string;
   lessonNumber: number;
-  activityType: ActivityType;
+  activityType: ActivityType | CourseActivityType;
   wpm: number;
   accuracy: number;
   errors: number;

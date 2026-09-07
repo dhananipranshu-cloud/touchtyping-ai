@@ -5,6 +5,7 @@ import { VirtualKeyboard } from "./VirtualKeyboard";
 import { HandGuide } from "./HandGuide";
 import { sound } from "@/lib/audio";
 import { recordAttemptAndUpdateProfile } from "@/lib/storage";
+import { useAutoScrollPrompt } from "@/lib/useAutoScrollPrompt";
 import type { KeyStat, TypingAttemptRecord, UserProfile, UserSettings } from "@/lib/types";
 
 type PracticeViewProps = {
@@ -80,6 +81,7 @@ export function PracticeView({ profile, settings, onUpdateProfile }: PracticeVie
   const [keyMistakes, setKeyMistakes] = useState<Record<number, boolean>>({});
   const keyStatsMap = useRef<Record<string, { correct: number; errors: number }>>({});
   const [isDone, setIsDone] = useState(false);
+  const promptRef = useAutoScrollPrompt(input.length);
 
   const resetSession = () => {
     setInput("");
@@ -266,7 +268,7 @@ export function PracticeView({ profile, settings, onUpdateProfile }: PracticeVie
         </div>
 
         {/* Text Prompt Stream */}
-        <div className="prompt-display-box practice-box">
+        <div className="prompt-display-box practice-box" ref={promptRef}>
           <div className="char-stream">
             {targetText.split("").map((c, i) => {
               let cls = "char-pending";
@@ -277,7 +279,7 @@ export function PracticeView({ profile, settings, onUpdateProfile }: PracticeVie
               }
               return (
                 <span key={i} className={`char-node ${cls}`}>
-                  {c === " " ? " " : c}
+                  {c === " " ? "\u00A0" : c}
                 </span>
               );
             })}

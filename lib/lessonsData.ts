@@ -92,15 +92,15 @@ export const lessonsData: Lesson[] = [
     }
   },
 
-  // LESSON 2: Left-Hand Basics (Q W E R T)
+  // LESSON 2: + E I
   {
     id: "lesson-2",
     number: 2,
     eyebrow: "Lesson 02",
-    title: "Left-Hand Basics",
-    description: "Expand your left hand reaching upward to Q, W, E, R, and T while keeping your home anchor intact.",
-    targetKeys: ["q", "w", "e", "r", "t"],
-    fingerFocus: "Left Pinky (Q), Left Ring (W), Left Middle (E), Left Index (R, T)",
+    title: "Adding E & I",
+    description: "Integrate E and I for vowel combinations across the keyboard.",
+    targetKeys: ["a", "s", "d", "f", "j", "k", "l", ";", "e", "i"],
+    fingerFocus: "Left Middle (E), Right Middle (I)",
     learningTips: [
       {
         title: "Smooth upward reach",
@@ -108,97 +108,14 @@ export const lessonsData: Lesson[] = [
         icon: "🚀"
       },
       {
-        title: "Index finger covers R and T",
-        text: "Your left index finger on 'F' handles both 'R' (directly above) and 'T' (up and slightly to the right). Always snap back to F.",
-        icon: "☝️"
-      },
-      {
-        title: "Middle finger reaches E",
-        text: "'E' is the most common letter in English. Practice reaching from 'D' to 'E' smoothly until it feels effortless.",
+        title: "The common vowels: E and I",
+        text: "'E' is the most common letter in English. Practice reaching from 'D' to 'E' smoothly. 'I' is reached from 'K'.",
         icon: "⚡"
       },
       {
         title: "Keep your right hand anchored",
         text: "While your left hand works on the top row, keep your right hand comfortably resting on J K L ;.",
         icon: "⚓"
-      }
-    ],
-    newKeys: [
-      { key: "q", finger: "Left Pinky", hand: "left", tip: "Reach up-left from A.", row: "top" },
-      { key: "w", finger: "Left Ring", hand: "left", tip: "Reach up-left from S.", row: "top" },
-      { key: "e", finger: "Left Middle", hand: "left", tip: "Reach up-left from D. Very frequent key!", row: "top" },
-      { key: "r", finger: "Left Index", hand: "left", tip: "Reach directly upward from F.", row: "top" },
-      { key: "t", finger: "Left Index", hand: "left", tip: "Reach up and right from F.", row: "top" }
-    ],
-    warmups: [
-      "qwert qwert asdfg qwert",
-      "frft frft swse aqsw qwert",
-      "de ed fr rf st ts we ew",
-      "tree fast wear water quiet"
-    ],
-    wordDrill: [
-      "wet", "red", "raw", "art", "tea", "sea", "war", "rate", "safe", "fast",
-      "tree", "west", "water", "start", "trade", "after", "wafer", "sweat", "tread"
-    ],
-    sentenceDrill: [
-      "we see a red tree",
-      "the water was fast",
-      "we start a safe trade",
-      "a red sea was wet",
-      "dad saw a fast water rat",
-      "tell the lad to start"
-    ],
-    paragraphDrill: [
-      "we start a safe trade as the red water falls. tell the lad that the tree was wet. a fast rat saw a sweet wafer.",
-      "after the trade we see a red tree. wear a safe dress as we walk west toward the fast water."
-    ],
-    interactivePrompts: [
-      "qwert red wet tree water fast safe start trade",
-      "we see a fast red tree as the water falls west",
-      "tell dad that we start a safe trade after tea"
-    ],
-    miniGame: {
-      id: "game-2",
-      title: "Left-Hand Velocity",
-      description: "Type fast left-hand words as they fall from above!",
-      words: ["wet", "red", "art", "tea", "sea", "war", "rate", "fast", "tree", "west", "water", "trade", "sweat"],
-      speed: 1.1,
-      durationSeconds: 45,
-      bonusMultiplier: 1.1
-    },
-    skillsTest: {
-      title: "Left-Hand Speed Check",
-      prompt: "we start a safe trade after tea. the fast red water was wet as we saw a tall tree west of the sea. tell dad to start the water.",
-      targetWpm: 18,
-      minAccuracy: 91,
-      durationSeconds: 60
-    }
-  },
-
-  // LESSON 3: Right-Hand Basics (Y U I O P)
-  {
-    id: "lesson-3",
-    number: 3,
-    eyebrow: "Lesson 03",
-    title: "Right-Hand Basics",
-    description: "Master the right-hand top row keys (Y, U, I, O, P) to complete vowel and consonant combinations.",
-    targetKeys: ["y", "u", "i", "o", "p"],
-    fingerFocus: "Right Index (Y, U), Right Middle (I), Right Ring (O), Right Pinky (P)",
-    learningTips: [
-      {
-        title: "Index finger covers Y and U",
-        text: "Your right index finger reaches upward from 'J' to 'U', and up-left to reach 'Y'. Always snap back to J.",
-        icon: "👆"
-      },
-      {
-        title: "The common vowels: I and O",
-        text: "Right middle reaches from 'K' to 'I'. Right ring reaches from 'L' to 'O'. Practice these smooth reaches.",
-        icon: "🌟"
-      },
-      {
-        title: "Pinky reach to P",
-        text: "Right pinky reaches from semicolon ';' upward to 'P'. Keep the rest of your hand steady without twisting.",
-        icon: "🖐️"
       },
       {
         title: "Alternate hands for smooth flow",
@@ -207,65 +124,161 @@ export const lessonsData: Lesson[] = [
       }
     ],
     newKeys: [
-      { key: "y", finger: "Right Index", hand: "right", tip: "Reach up and left from J.", row: "top" },
-      { key: "u", finger: "Right Index", hand: "right", tip: "Reach directly upward from J.", row: "top" },
-      { key: "i", finger: "Right Middle", hand: "right", tip: "Reach directly upward from K.", row: "top" },
-      { key: "o", finger: "Right Ring", hand: "right", tip: "Reach directly upward from L.", row: "top" },
-      { key: "p", finger: "Right Pinky", hand: "right", tip: "Reach directly upward from semicolon.", row: "top" }
+      { key: "e", finger: "Left Middle", hand: "left", tip: "Reach up-left from D. Very frequent key!", row: "top" },
+      { key: "i", finger: "Right Middle", hand: "right", tip: "Reach directly upward from K.", row: "top" }
     ],
     warmups: [
-      "yuiop yuiop hjkl; yuiop",
-      "jy ju ki lo ;p yuiop",
-      "you up joy pop pool loop",
-      "play pull your open soup"
+      "de ed fr rf st ts we ew",
+      "add sea she see set fed red",
+      "ice ride side died lied tied",
+      "idea idle isle file pile mile"
     ],
     wordDrill: [
-      "you", "joy", "oil", "lip", "pop", "put", "pay", "play", "poor", "pool",
-      "look", "loop", "soup", "pure", "keep", "peak", "your", "open", "pull"
+      "add", "all", "ask", "dad", "sad", "sea", "she", "see", "set", "red",
+      "bed", "hen", "men", "sell", "tell", "well", "fell", "bell", "deck", "desk",
+      "rest", "best", "ice", "ride", "side", "died", "idea", "idle", "file", "pile",
+      "mile", "like", "life", "live", "give", "have", "fine", "mine", "line", "kite",
+      "bit", "fit", "hit", "sit", "dip", "tip", "dill", "fill", "hill", "kill",
+      "skill", "still", "drill", "dies", "lies", "rise", "wise", "dice", "nice", "bike",
+      "hike", "hide", "slide", "pride", "guide", "smile", "while", "quite", "write", "white",
+      "deck", "desk", "rest", "best", "sell", "tell", "bell", "fell", "well", "yell"
     ],
     sentenceDrill: [
-      "you play in a pool",
-      "look at your soup",
-      "keep your oil pure",
-      "you put a pop in a cup",
-      "open your pool for joy",
-      "pull a rope up high"
+      "dad asks she sells red dresses",
+      "she fell and her head felt dead",
+      "the deer feeds on the green dell",
+      "he seals the deal with a handshake",
+      "she sells sea shells on the dell",
+      "she wipes the dice beside the well",
+      "the sad king fills the mill with rice",
+      "dad asks if jill will still ride",
+      "the life inside the house is fine",
+      "she writes while he slides the bike"
     ],
     paragraphDrill: [
-      "you look at your soup as you play in a pool. open your heart to joy and keep your hope pure.",
-      "pull up your loop and look at your play. keep a pure joy as you pour oil in a cup."
+      "she sells sea shells on the dell as dad asks her to add the fee. the deer feeds on the green field near the well. he seals the deal and tells her well done as the bell fell.",
+      "red trees seed the green field near the dell. she sees the deer and feeds it well. the man had a dead tree near the well and she sells the seeds for a fee."
     ],
     interactivePrompts: [
-      "yuiop you joy oil play pool pure look open",
-      "you keep your pure soup in a pool of joy",
-      "look at your play as you pull up a rope"
+      "add sea she see set fed red bed den hen men",
+      "ice ride side died lied tied idea idle file pile",
+      "like life live give have fine mine line kite"
+    ],
+    miniGame: {
+      id: "game-2",
+      title: "Vowel Explorer",
+      description: "Type words with E and I as they fall from above!",
+      words: ["add", "sea", "she", "see", "set", "fed", "red", "bed", "den", "hen", "men", "sell", "tell", "well", "fell", "bell", "deck", "desk", "rest", "best"],
+      speed: 1.1,
+      durationSeconds: 45,
+      bonusMultiplier: 1.1
+    },
+    skillsTest: {
+      title: "E I Speed Check",
+      prompt: "she sells ice slides by the side. jill rides a wide sled on the hill. dad asks if she will live idle. the bright smile hides a sad side.",
+      targetWpm: 18,
+      minAccuracy: 91,
+      durationSeconds: 60
+    }
+  },
+
+  // LESSON 3: + R O
+  {
+    id: "lesson-3",
+    number: 3,
+    eyebrow: "Lesson 03",
+    title: "Adding R & O",
+    description: "Combine R and O for richer word building and vocabulary.",
+    targetKeys: ["a", "s", "d", "f", "j", "k", "l", ";", "e", "i", "r", "o"],
+    fingerFocus: "Left Index (R), Right Ring (O)",
+    learningTips: [
+      {
+        title: "Index finger covers R",
+        text: "Your left index finger on 'F' handles 'R' (directly above). Always snap back to F.",
+        icon: "☝️"
+      },
+      {
+        title: "Ring finger reaches O",
+        text: "Right ring reaches from 'L' to 'O'. Practice these smooth reaches.",
+        icon: "🌟"
+      },
+      {
+        title: "Alternate hands for smooth flow",
+        text: "Notice how words alternate naturally between left and right hands. Relax your shoulders and breathe evenly.",
+        icon: "🌊"
+      },
+      {
+        title: "Posture check",
+        text: "Sit tall with shoulders relaxed. Feet flat on the floor. Keep elbows at a comfortable 90-degree angle.",
+        icon: "🧘"
+      }
+    ],
+    newKeys: [
+      { key: "r", finger: "Left Index", hand: "left", tip: "Reach directly upward from F.", row: "top" },
+      { key: "o", finger: "Right Ring", hand: "right", tip: "Reach directly upward from L.", row: "top" }
+    ],
+    warmups: [
+      "door floor more store shore score core for rod odd",
+      "dog log fog jog rode code mode node role pole hole",
+      "real read deal lead head dead raid grain brain rain",
+      "soil toil oil foil boil coil drip trip grip ripe"
+    ],
+    wordDrill: [
+      "door", "floor", "more", "store", "shore", "score", "core", "for", "rod", "odd",
+      "dog", "log", "fog", "jog", "rode", "code", "mode", "node", "role", "pole",
+      "hole", "sole", "doe", "foe", "toe", "rose", "pose", "dose", "real", "read",
+      "deal", "lead", "head", "dead", "raid", "grain", "brain", "rain", "train", "soil",
+      "toil", "oil", "foil", "boil", "coil", "drip", "trip", "grip", "ripe", "price",
+      "fire", "hire", "wire", "dire", "sire", "tire", "mire", "stir", "sir", "cried",
+      "dried", "tried", "pride", "ride", "side", "hide", "slide", "glide", "stride", "prize"
+    ],
+    sentenceDrill: [
+      "dad stores more rods by the door",
+      "she rode her dog across the floor",
+      "the frog jumped over the log",
+      "jill rose and wrote a code on the door",
+      "more frogs live by the shore",
+      "he scored core points on the road",
+      "she sold her rose for a real coin",
+      "jill wrote a story on red soil",
+      "he drills for oil near the shore",
+      "the red rose grows beside the road"
+    ],
+    paragraphDrill: [
+      "dad stores more rods by the door as she rode her dog across the floor. the frog jumped over the log and jill rose to write a code on the door. more frogs live by the shore.",
+      "he scored core points on the road while she sold her rose for a real coin. dod stores odd logs on the floor as jill rode the horse across the road."
+    ],
+    interactivePrompts: [
+      "door floor more store shore score core for rod odd",
+      "dog log fog jog rode code mode node role pole hole",
+      "real read deal lead head dead raid grain brain rain"
     ],
     miniGame: {
       id: "game-3",
-      title: "Right-Hand Orbit",
-      description: "Type right-hand top-row words to boost your rocket into orbit!",
-      words: ["you", "joy", "oil", "lip", "pop", "put", "pay", "play", "pool", "look", "soup", "pure", "open"],
+      title: "R O Revolution",
+      description: "Revolutionize your typing with R and O!",
+      words: ["door", "floor", "more", "store", "shore", "score", "core", "for", "rod", "odd", "dog", "log", "fog", "jog", "rode", "code", "mode", "rose", "role", "pole"],
       speed: 1.2,
       durationSeconds: 45,
       bonusMultiplier: 1.15
     },
     skillsTest: {
-      title: "Right-Hand Fluency Assessment",
-      prompt: "you play with joy in your pool. look at your soup and keep your oil pure. open your loop as you pull up a rope.",
+      title: "R O Fluency Assessment",
+      prompt: "she stores rice and oil by the door. jill rides a horse across the store floor. he drills for oil and finds more core. the story rises from the red soil.",
       targetWpm: 20,
       minAccuracy: 92,
       durationSeconds: 60
     }
   },
 
-  // LESSON 4: Complete Top Row (Q W E R T Y U I O P)
+  // LESSON 4: + W U T Y
   {
     id: "lesson-4",
     number: 4,
     eyebrow: "Lesson 04",
-    title: "Complete Top Row",
-    description: "Combine all 10 top row keys with the home row to type hundreds of rich English words effortlessly.",
-    targetKeys: ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p"],
+    title: "Adding W T U Y",
+    description: "Expand to the top row with W, T, U, and Y for hundreds of new words.",
+    targetKeys: ["a", "s", "d", "f", "j", "k", "l", ";", "e", "i", "r", "o", "w", "t", "u", "y"],
     fingerFocus: "Full coordination between left and right hand top-row reaches",
     learningTips: [
       {
@@ -290,164 +303,256 @@ export const lessonsData: Lesson[] = [
       }
     ],
     newKeys: [
-      { key: "q", finger: "Left Pinky", hand: "left", tip: "Top row far left", row: "top" },
-      { key: "w", finger: "Left Ring", hand: "left", tip: "Top row left ring", row: "top" },
-      { key: "e", finger: "Left Middle", hand: "left", tip: "Top row left middle", row: "top" },
-      { key: "r", finger: "Left Index", hand: "left", tip: "Top row left index", row: "top" },
-      { key: "t", finger: "Left Index", hand: "left", tip: "Top row center left", row: "top" },
-      { key: "y", finger: "Right Index", hand: "right", tip: "Top row center right", row: "top" },
-      { key: "u", finger: "Right Index", hand: "right", tip: "Top row right index", row: "top" },
-      { key: "i", finger: "Right Middle", hand: "right", tip: "Top row right middle", row: "top" },
-      { key: "o", finger: "Right Ring", hand: "right", tip: "Top row right ring", row: "top" },
-      { key: "p", finger: "Right Pinky", hand: "right", tip: "Top row far right", row: "top" }
+      { key: "w", finger: "Left Ring", hand: "left", tip: "Reach up-left from S.", row: "top" },
+      { key: "t", finger: "Left Index", hand: "left", tip: "Reach up and right from F.", row: "top" },
+      { key: "u", finger: "Right Index", hand: "right", tip: "Reach directly upward from J.", row: "top" },
+      { key: "y", finger: "Right Index", hand: "right", tip: "Reach up and left from J.", row: "top" }
     ],
     warmups: [
-      "qwert yuiop qwert yuiop",
-      "ty yt ty yt er re ui iu op po",
-      "type write power quiet paper",
-      "the quick power write water"
+      "wet red art tea sea war rate safe fast tree",
+      "west water start trade after sweat truth youth",
+      "dry try why shy sky fly cry fry wry sly",
+      "wade wide ride tide yell tell well dust rust just"
     ],
     wordDrill: [
-      "type", "write", "power", "quiet", "paper", "water", "party", "story", "great", "quote",
-      "treat", "praise", "route", "tower", "people", "report", "update", "proper", "letter"
+      "wet", "red", "art", "tea", "sea", "war", "rate", "safe", "fast", "tree",
+      "west", "water", "start", "trade", "after", "wafer", "sweat", "tread", "truth", "youth",
+      "dry", "try", "why", "shy", "sky", "fly", "by", "my", "cry", "fry",
+      "wry", "dry", "try", "why", "shy", "sky", "fly", "cry", "fry", "sly",
+      "wade", "wade", "wide", "ride", "died", "tide", "type", "yell", "tell", "well",
+      "duty", "jury", "rust", "dust", "trust", "just", "must", "wust", "tusk", "yusk",
+      "wore", "tore", "core", "more", "shore", "store", "four", "pour", "sour", "your",
+      "write", "white", "quite", "quite", "out", "but", "put", "cut", "hut", "nut"
     ],
     sentenceDrill: [
-      "we write a great story",
-      "people type on proper paper",
-      "you write a quiet report",
-      "the party was great today",
-      "keep your power and write well",
-      "they update the great report"
+      "dad writes on white water paper",
+      "she tries to type fast and dry",
+      "jill wore a wet shirt after rain",
+      "the youth starts trading art quickly",
+      "he wades through water after rain",
+      "we type fast and trust our dust",
+      "the dry tree fell on the wet road",
+      "she wore white shoes and typed well",
+      "jill wrote your story on paper",
+      "we start duty after the rust storm"
     ],
     paragraphDrill: [
-      "we write a great story on white paper. people type every quiet report with proper power and pride. keep your posture steady.",
-      "they write a great letter to update the team. type with power and quiet pride as you write each proper word."
+      "dad writes on white water paper as she tries to type fast and dry. jill wore a wet shirt after rain as the youth starts trading art quickly. he wades through water after rain.",
+      "we type fast and trust our dust. the dry tree fell on the wet road. she wore white shoes and typed well. jill wrote your story on paper as we start duty after the rust storm."
     ],
     interactivePrompts: [
-      "qwert yuiop type write power story report people",
-      "we write a great report with proper power and pride",
-      "people type quiet words as they write a great story"
+      "wet red art tea sea war rate safe fast tree",
+      "west water start trade after sweat truth youth",
+      "dry try why shy sky fly cry fry wry sly"
     ],
     miniGame: {
       id: "game-4",
-      title: "Top Row Blitz",
-      description: "Type top-row words to clear incoming word meteors!",
-      words: ["type", "write", "power", "quiet", "paper", "party", "story", "great", "quote", "treat", "tower", "people"],
+      title: "Top Row Takeoff",
+      description: "Take off with W, T, U, and Y keys!",
+      words: ["wet", "red", "art", "tea", "sea", "war", "rate", "fast", "tree", "west", "water", "start", "trade", "dry", "try", "sky", "fly", "type", "yell", "well"],
       speed: 1.25,
       durationSeconds: 50,
       bonusMultiplier: 1.2
     },
     skillsTest: {
-      title: "Top Row Mastery Challenge",
-      prompt: "we write a great story with proper power. people type quiet words on clean paper to update the team report. write with steady speed.",
+      title: "W T U Y Mastery Challenge",
+      prompt: "she writes truth on white water paper. we trust the dusty tower after dusk. jill types quite fast while standing. the youth tries trade after wet storm.",
       targetWpm: 22,
       minAccuracy: 92,
       durationSeconds: 60
     }
   },
 
-  // LESSON 5: Bottom Row — Left (Z X C V B)
+  // LESSON 5: + Q P
   {
     id: "lesson-5",
     number: 5,
     eyebrow: "Lesson 05",
-    title: "Bottom Row — Left",
-    description: "Learn the downward left-hand reaches: Z, X, C, V, and B for maximum vocabulary expansion.",
-    targetKeys: ["z", "x", "c", "v", "b"],
-    fingerFocus: "Left Pinky (Z), Left Ring (X), Left Middle (C), Left Index (V, B)",
+    title: "Adding Q & P",
+    description: "Complete the top row with Q and P for full upper-keyboard coverage.",
+    targetKeys: ["a", "s", "d", "f", "j", "k", "l", ";", "e", "i", "r", "o", "w", "t", "u", "y", "q", "p"],
+    fingerFocus: "Left Pinky (Q), Right Pinky (P)",
     learningTips: [
       {
-        title: "Downward diagonal curling",
-        text: "Reach down to the bottom row by curling your finger inward rather than dropping your palm.",
-        icon: "👇"
+        title: "Pinky reaches to Q and P",
+        text: "Left pinky reaches from 'A' up to 'Q'. Right pinky reaches from ';' up to 'P'. Keep the rest of your hand steady.",
+        icon: "🖐️"
       },
       {
-        title: "Index reaches both V and B",
-        text: "Your left index finger reaches down from 'F' to 'V' (directly down) and 'B' (down and right). Snap back to F!",
-        icon: "✌️"
+        title: "Alternate hands for smooth flow",
+        text: "Notice how words alternate naturally between left and right hands. Relax your shoulders and breathe evenly.",
+        icon: "🌊"
       },
       {
-        title: "Middle finger to C, Ring to X",
-        text: "From 'D', curl middle finger to 'C'. From 'S', curl ring finger to 'X'. Keep movements small and crisp.",
+        title: "Posture check",
+        text: "Sit tall with shoulders relaxed. Feet flat on the floor. Keep elbows at a comfortable 90-degree angle.",
+        icon: "🧘"
+      },
+      {
+        title: "The rhythm of returning home",
+        text: "After pressing any key, immediately return your finger back to its designated home-row anchor position.",
         icon: "🎯"
-      },
-      {
-        title: "Pinky curl to Z",
-        text: "'Z' requires curling your left pinky down from 'A'. Take your time with this less-frequent key.",
-        icon: "🐢"
       }
     ],
     newKeys: [
-      { key: "z", finger: "Left Pinky", hand: "left", tip: "Curl down-left from A.", row: "bottom" },
-      { key: "x", finger: "Left Ring", hand: "left", tip: "Curl down-left from S.", row: "bottom" },
-      { key: "c", finger: "Left Middle", hand: "left", tip: "Curl down-left from D.", row: "bottom" },
-      { key: "v", finger: "Left Index", hand: "left", tip: "Curl directly down from F.", row: "bottom" },
-      { key: "b", finger: "Left Index", hand: "left", tip: "Reach down and right from F.", row: "bottom" }
+      { key: "q", finger: "Left Pinky", hand: "left", tip: "Reach up-left from A.", row: "top" },
+      { key: "p", finger: "Right Pinky", hand: "right", tip: "Reach directly upward from semicolon.", row: "top" }
     ],
     warmups: [
-      "zxcvb zxcvb asdfg zxcvb",
-      "az sx dc fv fb zxcvb",
-      "box cup car voice brave",
-      "exact visit cover basic"
+      "quick quit queen quest quote quiet paper people pay play",
+      "pool poor pull push part past port pick pig pipe pile",
+      "pine pink pace page pair paint pale palm type typist quip",
+      "quake qualm queen quest quick quiet quirk quit quite quote"
     ],
     wordDrill: [
-      "box", "car", "cup", "cab", "cat", "vex", "van", "zip", "brave", "basic",
-      "voice", "cover", "exact", "extra", "black", "beach", "vivid", "zebra", "cabin"
+      "quick", "quit", "queen", "quest", "quote", "quiet", "paper", "people", "pay", "play",
+      "pool", "poor", "pull", "push", "part", "past", "port", "park", "pick", "pig",
+      "pipe", "pile", "pine", "pink", "pace", "page", "pair", "paint", "pale", "palm",
+      "type", "typist", "quip", "quake", "qualm", "queen", "quest", "quick", "quiet", "quirk",
+      "quit", "quite", "quote", "quest", "peep", "peer", "peek", "peel", "peck", "pest",
+      "port", "pour", "pull", "push", "pure", "purr", "purr", "purr", "purr", "purr"
     ],
     sentenceDrill: [
-      "the brave cat sat in a cab",
-      "we visit the vivid beach",
-      "pack the exact box in a van",
-      "a black cat has a calm voice",
-      "cover the box with extra care",
-      "the zebra ran past the cabin"
+      "the quick queen quotes a quiet paper",
+      "people pay to play in the pool",
+      "jill picks pink paper for her quest",
+      "we pull the pure port water quickly",
+      "quick people type quite fast today",
+      "the queen peeks past the port wall",
+      "she picks paint for her quiet page",
+      "we push pure paper through the port",
+      "quick pigs play past the pool wall",
+      "the queen peels paper at her desk"
     ],
     paragraphDrill: [
-      "the brave cat sat in a black box. we visit the vivid beach and pack extra bread in a van. cover every box with basic care.",
-      "a brave boy can drive a cab past the beach. we see a vivid zebra near the cabin as the cat rests."
+      "the quick queen quotes a quiet paper as people pay to play in the pool. jill picks pink paper for her quest while we pull the pure port water quickly.",
+      "quick people type quite fast today. the queen peeks past the port wall. she picks paint for her quiet page as we push pure paper through the port."
     ],
     interactivePrompts: [
-      "zxcvb box car cup van brave basic voice exact",
-      "the brave cat sat in a black box near the beach",
-      "pack the exact box and visit the vivid cabin"
+      "quick quit queen quest quote quiet paper people pay play",
+      "pool poor pull push part past port pick pig pipe pile",
+      "pine pink pace page pair paint pale palm type typist quip"
     ],
     miniGame: {
       id: "game-5",
-      title: "Left Bottom Dash",
-      description: "Type lower-left words to help the runner jump obstacles!",
-      words: ["box", "car", "cup", "cab", "cat", "van", "zip", "brave", "basic", "voice", "cover", "exact", "black"],
+      title: "Q P Power",
+      description: "Unlock the power of Q and P!",
+      words: ["quick", "quit", "queen", "quest", "quote", "quiet", "paper", "people", "pay", "play", "pool", "poor", "pull", "push", "part", "pick", "pig", "pipe", "pile", "pink"],
       speed: 1.3,
       durationSeconds: 50,
       bonusMultiplier: 1.25
     },
     skillsTest: {
-      title: "Left Bottom Accuracy Test",
-      prompt: "the brave boy packed an exact black box in the van. we visit the vivid beach near the quiet cabin with extra care.",
+      title: "Q P Mastery Challenge",
+      prompt: "quick people press pure paper fast. the queen proves quality purpose today. we pull quick paper through the port. she peeks at the paper pile quickly.",
       targetWpm: 24,
       minAccuracy: 92,
       durationSeconds: 60
     }
   },
 
-  // LESSON 6: Bottom Row — Right (N M , . /)
+  // LESSON 6: + G H
   {
     id: "lesson-6",
     number: 6,
     eyebrow: "Lesson 06",
-    title: "Bottom Row — Right",
-    description: "Complete the lower keyboard with N, M, Comma (,), Period (.), and Slash (/) for natural punctuation.",
-    targetKeys: ["n", "m", ",", ".", "/"],
-    fingerFocus: "Right Index (N, M), Right Middle (,), Right Ring (.), Right Pinky (/)",
+    title: "Adding G & H",
+    description: "Fill the home row center with G and H for seamless transitions.",
+    targetKeys: ["a", "s", "d", "f", "g", "j", "h", "k", "l", ";", "e", "i", "r", "o", "w", "t", "u", "y", "q", "p"],
+    fingerFocus: "Left Index (G), Right Index (H)",
     learningTips: [
       {
-        title: "Right index covers N and M",
-        text: "Reach down-left from 'J' to 'N', and directly down from 'J' to 'M'. Always return to J.",
-        icon: "👇"
+        title: "Index reaches G and H",
+        text: "Left index reaches right from 'F' to 'G'. Right index reaches left from 'J' to 'H'. Always snap back to home.",
+        icon: "☝️"
       },
       {
-        title: "Punctuation basics: Comma and Period",
-        text: "Curl right middle from 'K' to Comma (,). Curl right ring from 'L' to Period (.). These are essential for proper sentences.",
-        icon: "✍️"
+        title: "Alternate hands for smooth flow",
+        text: "Notice how words alternate naturally between left and right hands. Relax your shoulders and breathe evenly.",
+        icon: "🌊"
+      },
+      {
+        title: "Posture check",
+        text: "Sit tall with shoulders relaxed. Feet flat on the floor. Keep elbows at a comfortable 90-degree angle.",
+        icon: "🧘"
+      },
+      {
+        title: "The rhythm of returning home",
+        text: "After pressing any key, immediately return your finger back to its designated home-row anchor position.",
+        icon: "🎯"
+      }
+    ],
+    newKeys: [
+      { key: "g", finger: "Left Index", hand: "left", tip: "Reach inward to the right from F.", row: "home" },
+      { key: "h", finger: "Right Index", hand: "right", tip: "Reach inward to the left from J.", row: "home" }
+    ],
+    warmups: [
+      "had has have hash hag gag gap gas gash glad glass",
+      "head heat hear held help her here hero hide high",
+      "hill him his hit hog hope hot how huge hug gag",
+      "gate gave gaze get gift give glare glee glide glow"
+    ],
+    wordDrill: [
+      "had", "has", "have", "hash", "hag", "gag", "gap", "gas", "gash", "glad",
+      "glass", "head", "heat", "hear", "held", "help", "her", "here", "hero", "hide",
+      "high", "hill", "him", "his", "hit", "hog", "hope", "hot", "how", "huge",
+      "hug", "gag", "gap", "gas", "gasp", "gate", "gave", "gaze", "get", "gift",
+      "give", "glare", "glee", "glide", "glow", "glue", "hair", "hall", "halt", "hand",
+      "hang", "hare", "harm", "harp", "hash", "hat", "heap", "heat", "heed", "heel"
+    ],
+    sentenceDrill: [
+      "had she helped get the glad glass",
+      "jill hogs the gate and laughs",
+      "he hags and gags at the gate",
+      "get the glass and have some hash",
+      "she had a glad gasp at the gate",
+      "hag and gag on the glass hill",
+      "have some hash at the glad hall",
+      "he held the glass and had hope",
+      "gasp at the glad head of hair",
+      "get help and have a glad hug"
+    ],
+    paragraphDrill: [
+      "had she helped get the glad glass from the gate. jill hogs the gate and laughs as he hags and gags at the gate. get the glass and have some hash.",
+      "she had a glad gasp at the gate. hag and gag on the glass hill. have some hash at the glad hall as he held the glass and had hope."
+    ],
+    interactivePrompts: [
+      "had has have hash hag gag gap gas gash glad glass",
+      "head heat hear held help her here hero hide high",
+      "hill him his hit hog hope hot how huge hug gag"
+    ],
+    miniGame: {
+      id: "game-6",
+      title: "G H Gateway",
+      description: "Open the gateway to G and H mastery!",
+      words: ["had", "has", "have", "hash", "gag", "gap", "gas", "gash", "glad", "glass", "head", "heat", "hear", "held", "help", "her", "here", "hero", "hide", "high"],
+      speed: 1.3,
+      durationSeconds: 50,
+      bonusMultiplier: 1.3
+    },
+    skillsTest: {
+      title: "G H Speed Challenge",
+      prompt: "quick people had a glad gasp at gate as she held the glass and helped get gift. glide and glee at the glass hall quickly while we help and hug at the gate hero.",
+      targetWpm: 25,
+      minAccuracy: 93,
+      durationSeconds: 60
+    }
+  },
+
+  // LESSON 7: + Z /
+  {
+    id: "lesson-7",
+    number: 7,
+    eyebrow: "Lesson 07",
+    title: "Adding Z & /",
+    description: "Begin the bottom row with Z and slash for expanded typing.",
+    targetKeys: ["a", "s", "d", "f", "g", "j", "h", "k", "l", ";", "e", "i", "r", "o", "w", "t", "u", "y", "q", "p", "z", "/"],
+    fingerFocus: "Left Pinky (Z), Right Pinky (/)",
+    learningTips: [
+      {
+        title: "Pinky curl to Z",
+        text: "'Z' requires curling your left pinky down from 'A'. Take your time with this less-frequent key.",
+        icon: "🐢"
       },
       {
         title: "Right pinky reaches Slash",
@@ -455,473 +560,419 @@ export const lessonsData: Lesson[] = [
         icon: "🪄"
       },
       {
-        title: "Space after punctuation",
-        text: "Always tap the Spacebar with your thumb immediately after a comma or period.",
-        icon: "⌨️"
+        title: "Posture check",
+        text: "Sit tall with shoulders relaxed. Feet flat on the floor. Keep elbows at a comfortable 90-degree angle.",
+        icon: "🧘"
+      },
+      {
+        title: "The rhythm of returning home",
+        text: "After pressing any key, immediately return your finger back to its designated home-row anchor position.",
+        icon: "🎯"
       }
     ],
     newKeys: [
-      { key: "n", finger: "Right Index", hand: "right", tip: "Reach down and left from J.", row: "bottom" },
-      { key: "m", finger: "Right Index", hand: "right", tip: "Curl directly down from J.", row: "bottom" },
-      { key: ",", finger: "Right Middle", hand: "right", tip: "Curl down from K for comma.", row: "bottom" },
-      { key: ".", finger: "Right Ring", hand: "right", tip: "Curl down from L for period.", row: "bottom" },
+      { key: "z", finger: "Left Pinky", hand: "left", tip: "Curl down-left from A.", row: "bottom" },
       { key: "/", finger: "Right Pinky", hand: "right", tip: "Curl down from semicolon for slash.", row: "bottom" }
     ],
     warmups: [
-      "nm,. / nm,. / jkl; nm,.",
-      "jn jm k, l. ;/ nm,.",
-      "man, moon, mind. name, norm.",
-      "calm, kind, warm. time, more."
+      "zest zany zone zero zip zoo zeal zinc zebra zapper fizz",
+      "fuzz buzz jazz quiz haze daze gaze maze size prize",
+      "rise wise zero zest zone zip zoo zeal zinc zebra zapper",
+      "fizz fuzz buzz jazz quiz haze daze gaze maze size prize"
     ],
     wordDrill: [
-      "man", "men", "name", "moon", "mind", "norm", "calm", "time", "warm", "rain",
-      "main", "money", "melon", "minor", "modern", "moment", "manner", "common"
+      "zest", "zany", "zone", "zero", "zip", "zoo", "zeal", "zinc", "zebra", "zapper",
+      "fizz", "fuzz", "buzz", "jazz", "quiz", "fizz", "fuzz", "buzz", "jazz", "quiz",
+      "zip", "zap", "zoo", "zen", "zest", "zero", "zinc", "zone", "zany", "zeal",
+      "haze", "daze", "gaze", "maze", "laze", "baze", "faze", "raze", "taze", "waze",
+      "size", "prize", "rise", "wise", "wise", "size", "prize", "rise", "wise", "size",
+      "zest", "zone", "zero", "zip", "zoo", "zeal", "zinc", "zebra", "zapper", "zest"
     ],
     sentenceDrill: [
-      "a calm mind is a warm companion.",
-      "the moon is bright, calm, and clear.",
-      "take time, make money, and be kind.",
-      "name the main minor point now.",
-      "we can win, learn, and grow.",
-      "rain fell on the warm melon."
+      "the zebra zips past the zone",
+      "jazz fizzles at the zoo gate",
+      "quiz the zany zapper at zero",
+      "haze and daze at the maze gate",
+      "size the prize at the zone pool",
+      "buzz and fizz at the jazz hall",
+      "zip past the zoo with zeal",
+      "the zebra had zero zeal at zoo",
+      "quiz the zapper at the gate",
+      "fizz and buzz at the jazz gate"
     ],
     paragraphDrill: [
-      "a calm mind brings warm thoughts. take time to learn, practice every day, and make steady progress. modern typing is smooth.",
-      "the moon shines bright on the calm river. we walk, talk, and listen to the quiet rain on the warm roof."
+      "the zebra zips past the zone gate as jazz fizzles at the zoo. quiz the zany zapper at zero as haze and daze fill the maze gate.",
+      "size the prize at the zone pool. buzz and fizz at the jazz hall. zip past the zoo with zeal as the zebra had zero zeal at the zoo."
     ],
     interactivePrompts: [
-      "nm,. / man moon mind calm time name norm modern",
-      "a calm mind is bright, clear, and steady every day.",
-      "take time, make progress, and learn modern typing."
-    ],
-    miniGame: {
-      id: "game-6",
-      title: "Punctuation Pilot",
-      description: "Type words and punctuation accurately to navigate through mountain arches!",
-      words: ["man,", "moon.", "mind,", "calm.", "time,", "warm.", "main,", "money.", "modern,"],
-      speed: 1.3,
-      durationSeconds: 50,
-      bonusMultiplier: 1.3
-    },
-    skillsTest: {
-      title: "Bottom Row & Punctuation Test",
-      prompt: "a calm mind brings warm thoughts. take time, make progress, and learn to type with precision. the modern world needs clear writing.",
-      targetWpm: 25,
-      minAccuracy: 93,
-      durationSeconds: 60
-    }
-  },
-
-  // LESSON 7: Full Alphabet (All letter keys)
-  {
-    id: "lesson-7",
-    number: 7,
-    eyebrow: "Lesson 07",
-    title: "Full Alphabet",
-    description: "Synthesize all 26 letters of the English alphabet across top, home, and bottom rows with seamless transitions.",
-    targetKeys: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"],
-    fingerFocus: "Complete 10-finger muscle memory across all 3 letter rows",
-    learningTips: [
-      {
-        title: "All 26 letters unlocked!",
-        text: "You now know the physical position of every single letter on the keyboard. Celebrate this huge milestone!",
-        icon: "🎉"
-      },
-      {
-        title: "Look ahead at the next word",
-        text: "While typing one word, let your eyes scan the upcoming word. This eliminates hesitations between words.",
-        icon: "👁️"
-      },
-      {
-        title: "Eliminate excess finger movement",
-        text: "Keep non-typing fingers hovering close to the home row. Smaller movements equal faster, less tiring typing.",
-        icon: "✨"
-      },
-      {
-        title: "Pangram mastery",
-        text: "A pangram contains every letter of the alphabet. Practicing pangrams sharpens every single finger reflex.",
-        icon: "🏆"
-      }
-    ],
-    newKeys: [
-      { key: "g", finger: "Left Index", hand: "left", tip: "Reach inward to the right from F.", row: "home" },
-      { key: "h", finger: "Right Index", hand: "right", tip: "Reach inward to the left from J.", row: "home" },
-      { key: "a-z", finger: "All Fingers", hand: "both", tip: "Every letter key is now in play.", row: "home" }
-    ],
-    warmups: [
-      "abcdefghijklmnopqrstuvwxyz",
-      "the quick brown fox jumps over the lazy dog",
-      "pack my box with five dozen liquor jugs",
-      "sphinx of black quartz judge my vow"
-    ],
-    wordDrill: [
-      "quick", "brown", "jumps", "lazy", "quartz", "vow", "judge", "flock", "sphinx",
-      "bright", "flight", "rhythm", "oxygen", "journey", "galaxy", "keyboard", "master"
-    ],
-    sentenceDrill: [
-      "the quick brown fox jumps over the lazy dog.",
-      "pack my box with five dozen liquor jugs.",
-      "a quick movement of the enemy will jeopardize six gunboats.",
-      "jack quietly moved up front and seized the big prize.",
-      "bright wizards jump quickly for a joyful fox."
-    ],
-    paragraphDrill: [
-      "the quick brown fox jumps over the lazy dog. pack my box with five dozen liquor jugs. sphinx of black quartz, judge my vow with joyful accuracy and speed.",
-      "touch typing unlocks effortless digital writing. as every finger learns its natural home, words flow directly from your mind onto the screen with calm clarity."
-    ],
-    interactivePrompts: [
-      "the quick brown fox jumps over the lazy dog every day.",
-      "pack my box with five dozen glass jars and golden jugs.",
-      "bright wizards jump quickly and judge every joyful prize."
+      "zest zany zone zero zip zoo zeal zinc zebra zapper fizz",
+      "fuzz buzz jazz quiz haze daze gaze maze size prize",
+      "rise wise zero zest zone zip zoo zeal zinc zebra zapper"
     ],
     miniGame: {
       id: "game-7",
-      title: "Alphabet Galaxy",
-      description: "Type complete pangram words before alien craft land on your base!",
-      words: ["quick", "brown", "jumps", "lazy", "quartz", "judge", "sphinx", "bright", "rhythm", "galaxy", "journey"],
+      title: "Z Slash Zone",
+      description: "Enter the zone with Z and / keys!",
+      words: ["zest", "zany", "zone", "zero", "zip", "zoo", "zeal", "zinc", "zebra", "fizz", "fuzz", "buzz", "jazz", "quiz", "haze", "daze", "gaze", "maze", "size", "prize"],
       speed: 1.35,
       durationSeconds: 50,
       bonusMultiplier: 1.35
     },
     skillsTest: {
-      title: "Full Alphabet Speed & Accuracy Test",
-      prompt: "the quick brown fox jumps over the lazy dog. jack quietly moved up front and seized the big prize. typing every letter smoothly builds true mastery.",
+      title: "Z Slash Speed",
+      prompt: "quick zebra zips past maze gate fast as quiz and fizz fill jazz hall zone. size the prize at zero zone quickly while jazz fizzles as zebra zips past zoo.",
       targetWpm: 28,
       minAccuracy: 93,
       durationSeconds: 60
     }
   },
 
-  // LESSON 8: Capital Letters (Shift + letters)
+  // LESSON 8: + X .
   {
     id: "lesson-8",
     number: 8,
     eyebrow: "Lesson 08",
-    title: "Capital Letters",
-    description: "Master the Shift keys using the opposite-hand rule for crisp, professional capitalization.",
-    targetKeys: ["Shift", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z"],
-    fingerFocus: "Opposite Pinky on Shift while opposite hand types the letter",
+    title: "Adding X & .",
+    description: "Add X and period for more bottom-row words and punctuation.",
+    targetKeys: ["a", "s", "d", "f", "g", "j", "h", "k", "l", ";", "e", "i", "r", "o", "w", "t", "u", "y", "q", "p", "z", "/", "x", "."],
+    fingerFocus: "Left Ring (X), Right Ring (.)",
     learningTips: [
       {
-        title: "The Golden Opposite-Hand Shift Rule",
-        text: "When capitalizing a LEFT-hand letter (like 'A' or 'T'), hold RIGHT Shift with your right pinky. When capitalizing a RIGHT-hand letter (like 'J' or 'O'), hold LEFT Shift with your left pinky.",
-        icon: "🌟"
+        title: "Middle finger to X",
+        text: "From 'S', curl ring finger to 'X'. Keep movements small and crisp.",
+        icon: "🎯"
       },
       {
-        title: "Never use Caps Lock for single capitals",
-        text: "Caps Lock requires two taps (on and off) and breaks your flow. Train yourself to use Shift fluidly.",
-        icon: "🚫"
+        title: "Ring finger to Period",
+        text: "Curl right ring from 'L' to Period (.). These are essential for proper sentences.",
+        icon: "✍️"
       },
       {
-        title: "Hold Shift first, then tap the letter",
-        text: "Press and hold the Shift key slightly before tapping the letter, then release Shift promptly.",
-        icon: "⏱️"
+        title: "Posture check",
+        text: "Sit tall with shoulders relaxed. Feet flat on the floor. Keep elbows at a comfortable 90-degree angle.",
+        icon: "🧘"
       },
       {
-        title: "Keep anchor fingers grounded",
-        text: "While your pinky reaches for Shift, keep the rest of that hand steady near home row.",
-        icon: "⚓"
+        title: "The rhythm of returning home",
+        text: "After pressing any key, immediately return your finger back to its designated home-row anchor position.",
+        icon: "🎯"
       }
     ],
     newKeys: [
-      { key: "LeftShift", finger: "Left Pinky", hand: "left", tip: "Hold when typing right-hand capital letters.", row: "bottom" },
-      { key: "RightShift", finger: "Right Pinky", hand: "right", tip: "Hold when typing left-hand capital letters.", row: "bottom" }
+      { key: "x", finger: "Left Ring", hand: "left", tip: "Curl down-left from S.", row: "bottom" },
+      { key: ".", finger: "Right Ring", hand: "right", tip: "Curl down from L for period.", row: "bottom" }
     ],
     warmups: [
-      "Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj",
-      "Kk Ll Mm Nn Oo Pp Qq Rr Ss Tt",
-      "Uu Vv Ww Xx Yy Zz",
-      "London Paris Tokyo New York Sydney"
+      "box fox mix six tax wax max fix pix nix",
+      "next text exam axle oxide pixel box fox mix six",
+      "tax wax max fix pix nix next text exam axle",
+      "oxide pixel box fox mix six tax wax max fix"
     ],
     wordDrill: [
-      "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday",
-      "January", "March", "April", "June", "August", "October", "December",
-      "America", "Europe", "Asia", "London", "Tokyo", "Python", "JavaScript"
+      "box", "fox", "mix", "six", "tax", "wax", "max", "fix", "pix", "nix",
+      "next", "text", "exam", "axle", "oxide", "pixel", "fox", "box", "mix", "six",
+      "tax", "wax", "max", "fix", "pix", "nix", "next", "text", "exam", "axle",
+      "oxide", "pixel", "box", "fox", "mix", "six", "tax", "wax", "max", "fix",
+      "next", "text", "exam", "axle", "oxide", "pixel", "box", "fox", "mix", "six",
+      "tax", "wax", "max", "fix", "next", "text", "exam", "axle", "oxide", "pixel"
     ],
     sentenceDrill: [
-      "Alice and Bob visited Paris on Monday.",
-      "The United States and Canada share a long border.",
-      "Tokyo is the bustling capital of Japan.",
-      "In March, Oliver traveled across Europe.",
-      "Dr. Watson and Sherlock Holmes solved the mystery.",
-      "Queen Victoria reigned for many decades."
+      "the fox mixes next to the box",
+      "six people fix the max tax",
+      "we examine the oxide pixel box",
+      "next the fox mixes wax and oil",
+      "fix the box and mix the six",
+      "we max the text and next the fix",
+      "examine the pixel box on the desk",
+      "next we fix the oxide and wax",
+      "six foxes mix next to the box",
+      "the tax exam has six max parts"
     ],
     paragraphDrill: [
-      "On Monday morning, Emma and Liam arrived in New York City. They visited Central Park, the Empire State Building, and the Metropolitan Museum of Art before catching a train to Boston.",
-      "Throughout history, leaders like Abraham Lincoln and Winston Churchill inspired nations with powerful speeches. Clear writing requires proper capitalization of names, places, and titles."
+      "the fox mixes next to the box as six people fix the max tax. we examine the oxide pixel box while next the fox mixes wax and oil.",
+      "fix the box and mix the six. we max the text and next the fix. examine the pixel box on the desk as next we fix the oxide and wax."
     ],
     interactivePrompts: [
-      "Alice and Bob visited London, Paris, and Tokyo in April.",
-      "Monday, Wednesday, and Friday are great days to practice typing.",
-      "The Pacific Ocean is larger than the Atlantic Ocean."
+      "box fox mix six tax wax max fix pix nix",
+      "next text exam axle oxide pixel box fox mix six",
+      "tax wax max fix pix nix next text exam axle"
     ],
     miniGame: {
       id: "game-8",
-      title: "Capital Climber",
-      description: "Type capitalized proper nouns to scale the skyscraper!",
-      words: ["Monday", "Friday", "London", "Tokyo", "Paris", "America", "Europe", "January", "Python", "JavaScript", "Empire"],
+      title: "X Period Explorer",
+      description: "Explore X and period keys in action!",
+      words: ["box", "fox", "mix", "six", "tax", "wax", "max", "fix", "next", "text", "exam", "axle", "oxide", "pixel", "box", "fox", "mix", "six", "tax", "wax"],
       speed: 1.4,
       durationSeconds: 50,
       bonusMultiplier: 1.4
     },
     skillsTest: {
-      title: "Capitalization Fluency Exam",
-      prompt: "On Friday, Dr. Sarah Jenkins presented her research in London. Scholars from Harvard, Oxford, and Tokyo praised the clear findings. Practice creates effortless mastery.",
+      title: "X Period Speed",
+      prompt: "quick fox mixes wax next to box fast as six people fix oxide pixel text. we examine the text on desk box fast while next fox mixes wax and oil quickly.",
       targetWpm: 30,
       minAccuracy: 94,
       durationSeconds: 60
     }
   },
 
-  // LESSON 9: Numbers (1 2 3 4 5 6 7 8 9 0)
+  // LESSON 9: + C ,
   {
     id: "lesson-9",
     number: 9,
     eyebrow: "Lesson 09",
-    title: "Numbers",
-    description: "Reach upward to the number row (1-0) using designated fingers without losing your home-row bearings.",
-    targetKeys: ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"],
-    fingerFocus: "Left: 1 (Pinky), 2 (Ring), 3 (Middle), 4/5 (Index) | Right: 6/7 (Index), 8 (Middle), 9 (Ring), 0 (Pinky)",
+    title: "Adding C & ,",
+    description: "Complete the left bottom row with C and comma.",
+    targetKeys: ["a", "s", "d", "f", "g", "j", "h", "k", "l", ";", "e", "i", "r", "o", "w", "t", "u", "y", "q", "p", "z", "/", "x", ".", "c", ","],
+    fingerFocus: "Left Middle (C), Right Middle (,)",
     learningTips: [
       {
-        title: "The number row finger lanes",
-        text: "Each number key directly above a top-row key is typed by the same finger: 1 (Q finger), 2 (W finger), 3 (E finger), 4 & 5 (R & T finger).",
-        icon: "🔢"
+        title: "Middle finger to C",
+        text: "From 'D', curl middle finger to 'C'. Keep movements small and crisp.",
+        icon: "🎯"
       },
       {
-        title: "Right hand numbers",
-        text: "6 & 7 (Index), 8 (Middle), 9 (Ring), 0 (Pinky). Always snap back to J K L ; after pressing a number.",
-        icon: "🖐️"
+        title: "Middle finger to Comma",
+        text: "Curl right middle from 'K' to Comma (,). These are essential for proper sentences.",
+        icon: "✍️"
       },
       {
-        title: "Don't look at the top row",
-        text: "Number reaches are slightly longer. Feel the distance with your fingertips rather than glancing down.",
-        icon: "📏"
+        title: "Posture check",
+        text: "Sit tall with shoulders relaxed. Feet flat on the floor. Keep elbows at a comfortable 90-degree angle.",
+        icon: "🧘"
       },
       {
-        title: "Rhythmic pacing with digits",
-        text: "When numbers appear in text, slow down slightly to preserve your 95%+ accuracy standard.",
-        icon: "⏳"
+        title: "The rhythm of returning home",
+        text: "After pressing any key, immediately return your finger back to its designated home-row anchor position.",
+        icon: "🎯"
       }
     ],
     newKeys: [
-      { key: "1", finger: "Left Pinky", hand: "left", tip: "Reach up past Q to 1.", row: "number" },
-      { key: "2", finger: "Left Ring", hand: "left", tip: "Reach up past W to 2.", row: "number" },
-      { key: "3", finger: "Left Middle", hand: "left", tip: "Reach up past E to 3.", row: "number" },
-      { key: "4", finger: "Left Index", hand: "left", tip: "Reach up past R to 4.", row: "number" },
-      { key: "5", finger: "Left Index", hand: "left", tip: "Reach up past T to 5.", row: "number" },
-      { key: "6", finger: "Right Index", hand: "right", tip: "Reach up past Y to 6.", row: "number" },
-      { key: "7", finger: "Right Index", hand: "right", tip: "Reach up past U to 7.", row: "number" },
-      { key: "8", finger: "Right Middle", hand: "right", tip: "Reach up past I to 8.", row: "number" },
-      { key: "9", finger: "Right Ring", hand: "right", tip: "Reach up past O to 9.", row: "number" },
-      { key: "0", finger: "Right Pinky", hand: "right", tip: "Reach up past P to 0.", row: "number" }
+      { key: "c", finger: "Left Middle", hand: "left", tip: "Curl down-left from D.", row: "bottom" },
+      { key: ",", finger: "Right Middle", hand: "right", tip: "Curl down from K for comma.", row: "bottom" }
     ],
     warmups: [
-      "12345 67890 12345 67890",
-      "1a 2s 3d 4f 5f 6j 7j 8k 9l 0;",
-      "1984 2024 100 250 500 1000",
-      "12 34 56 78 90 2026 365 24 7"
+      "cat car cab cap cot cut cup cur cub can",
+      "ace ice once pace rice slice price nice mice dice",
+      "cat car cab cap cot cut cup cur cub can",
+      "ace ice once pace rice slice price nice mice dice"
     ],
     wordDrill: [
-      "1st", "2nd", "3rd", "4th", "5th", "10th", "100m", "50km", "365days",
-      "24hours", "60mins", "1999", "2020", "2026", "room101", "flight404"
+      "cat", "car", "cab", "cap", "cot", "cut", "cup", "cur", "cub", "can",
+      "ace", "ice", "once", "pace", "rice", "slice", "price", "nice", "mice", "dice",
+      "ace", "ice", "once", "pace", "rice", "slice", "price", "nice", "mice", "dice",
+      "ace", "ice", "once", "pace", "rice", "slice", "price", "nice", "mice", "dice",
+      "ace", "ice", "once", "pace", "rice", "slice", "price", "nice", "mice", "dice",
+      "cat", "car", "cab", "cap", "cot", "cut", "cup", "cur", "cub", "can"
     ],
     sentenceDrill: [
-      "The year 2026 has 365 days and 52 weeks.",
-      "Flight 747 departs at gate 18 at 09:30 in the morning.",
-      "We ordered 12 apples, 4 oranges, and 25 sweet berries.",
-      "The top speed was 120 km/h on highway 80.",
-      "In 1969, Apollo 11 landed on the moon with 3 astronauts.",
-      "Her phone number ends with 4092 and 8175."
+      "the cat can catch mice on the ice",
+      "slice the rice and cut the car",
+      "ace the price and pay once",
+      "nice mice cut rice on ice",
+      "can the cat cut rice once",
+      "cut the cap and cup on ice",
+      "slice the price and pay the cat",
+      "nice mice chase the car once",
+      "ace the price and cut the cap",
+      "the cat and mice cut rice"
     ],
     paragraphDrill: [
-      "In 2026, over 500 students completed the 13 lessons of the typing course. On average, their speed improved from 15 WPM to 45 WPM within 30 days of 20-minute daily practice.",
-      "The marathon of 42 kilometers attracted 1250 runners from 48 countries. The winner finished in 2 hours, 8 minutes, and 35 seconds, setting a new record for 2026."
+      "the cat can catch mice on the ice as slice the rice and cut the car. ace the price and pay once while nice mice cut rice on ice.",
+      "can the cat cut rice once. cut the cap and cup on ice. slice the price and pay the cat as nice mice chase the car once."
     ],
     interactivePrompts: [
-      "12345 67890 In 2026 we have 365 days and 24 hours in 1 day.",
-      "Flight 404 landed at 10:45 with 180 passengers on runway 27.",
-      "There are 50 states, 7 continents, and 195 nations in the world."
+      "cat car cab cap cot cut cup cur cub can",
+      "ace ice once pace rice slice price nice mice dice",
+      "cat car cab cap cot cut cup cur cub can"
     ],
     miniGame: {
       id: "game-9",
-      title: "Number Matrix",
-      description: "Type number combinations quickly to defuse the security locks!",
-      words: ["2026", "1984", "100m", "365", "24/7", "747", "1250", "4092", "8175", "10th", "50km"],
+      title: "C Comma Catch",
+      description: "Catch C and comma in every word!",
+      words: ["cat", "car", "cab", "cap", "cot", "cut", "cup", "cur", "cub", "can", "ace", "ice", "once", "pace", "rice", "slice", "price", "nice", "mice", "dice"],
       speed: 1.4,
       durationSeconds: 50,
       bonusMultiplier: 1.45
     },
     skillsTest: {
-      title: "Number Row Certification",
-      prompt: "In 2026, about 85% of professionals type over 40 words per minute. A team of 12 engineers built 35 new features in 100 days across 4 major releases.",
+      title: "C Comma Speed",
+      prompt: "quick cat catches mice on ice fast as slice rice and cut car once. ace price and pay once nice fast while nice mice chase cat on ice fast.",
       targetWpm: 32,
       minAccuracy: 94,
       durationSeconds: 60
     }
   },
 
-  // LESSON 10: Symbols (! @ # $ % ^ & * ( ))
+  // LESSON 10: + V M
   {
     id: "lesson-10",
     number: 10,
     eyebrow: "Lesson 10",
-    title: "Symbols",
-    description: "Combine Shift with the number row for standard symbols (! @ # $ % ^ & * ( )) used in coding, math, and messaging.",
-    targetKeys: ["!", "@", "#", "$", "%", "^", "&", "*", "(", ")"],
-    fingerFocus: "Opposite Shift + corresponding number row finger",
+    title: "Adding V & M",
+    description: "Near-complete coverage with V and M for maximum vocabulary.",
+    targetKeys: ["a", "s", "d", "f", "g", "j", "h", "k", "l", ";", "e", "i", "r", "o", "w", "t", "u", "y", "q", "p", "z", "/", "x", ".", "c", ",", "v", "m"],
+    fingerFocus: "Left Index (V), Right Index (M)",
     learningTips: [
       {
-        title: "Symbol coordinate mapping",
-        text: "Symbols reside on the number keys: ! (Shift+1), @ (Shift+2), # (Shift+3), $ (Shift+4), % (Shift+5), ^ (Shift+6), & (Shift+7), * (Shift+8), ( (Shift+9), ) (Shift+0).",
-        icon: "🔣"
+        title: "Index reaches V and M",
+        text: "Left index reaches down from 'F' to 'V'. Right index reaches down from 'J' to 'M'. Always snap back to home.",
+        icon: "☝️"
       },
       {
-        title: "Always use the opposite pinky for Shift",
-        text: "For symbols 1-5 (Left Hand), hold RIGHT Shift with your right pinky. For symbols 6-0 (Right Hand), hold LEFT Shift with your left pinky.",
-        icon: "💡"
+        title: "Alternate hands for smooth flow",
+        text: "Notice how words alternate naturally between left and right hands. Relax your shoulders and breathe evenly.",
+        icon: "🌊"
       },
       {
-        title: "Parentheses pair naturally",
-        text: "( is Shift+9 (right ring); ) is Shift+0 (right pinky). Hold left Shift while typing both smoothly.",
-        icon: "🧩"
-      },
-      {
-        title: "Patience with complex symbols",
-        text: "Symbols take slightly longer to internalize. Focus on clean, deliberate hand posture.",
+        title: "Posture check",
+        text: "Sit tall with shoulders relaxed. Feet flat on the floor. Keep elbows at a comfortable 90-degree angle.",
         icon: "🧘"
+      },
+      {
+        title: "The rhythm of returning home",
+        text: "After pressing any key, immediately return your finger back to its designated home-row anchor position.",
+        icon: "🎯"
       }
     ],
     newKeys: [
-      { key: "!", finger: "Left Pinky", hand: "left", tip: "Right Shift + 1", row: "number" },
-      { key: "@", finger: "Left Ring", hand: "left", tip: "Right Shift + 2 (email symbol)", row: "number" },
-      { key: "#", finger: "Left Middle", hand: "left", tip: "Right Shift + 3 (hashtag/number)", row: "number" },
-      { key: "$", finger: "Left Index", hand: "left", tip: "Right Shift + 4 (dollar)", row: "number" },
-      { key: "%", finger: "Left Index", hand: "left", tip: "Right Shift + 5 (percent)", row: "number" },
-      { key: "^", finger: "Right Index", hand: "right", tip: "Left Shift + 6 (caret)", row: "number" },
-      { key: "&", finger: "Right Index", hand: "right", tip: "Left Shift + 7 (ampersand)", row: "number" },
-      { key: "*", finger: "Right Middle", hand: "right", tip: "Left Shift + 8 (asterisk)", row: "number" },
-      { key: "(", finger: "Right Ring", hand: "right", tip: "Left Shift + 9 (open parenthesis)", row: "number" },
-      { key: ")", finger: "Right Pinky", hand: "right", tip: "Left Shift + 0 (close parenthesis)", row: "number" }
+      { key: "v", finger: "Left Index", hand: "left", tip: "Curl directly down from F.", row: "bottom" },
+      { key: "m", finger: "Right Index", hand: "right", tip: "Curl directly down from J.", row: "bottom" }
     ],
     warmups: [
-      "! @ # $ % ^ & * ( )",
-      "1! 2@ 3# 4$ 5% 6^ 7& 8* 9( 0)",
-      "(100%) ($50) (user@mail.com) #1",
-      "save 25% on $100 items & win!"
+      "van vat vim vow view vine vote very vast vex map man mat mix miss mice",
+      "van vat vim vow view vine vote very vast vex map man mat mix miss mice",
+      "van vat vim vow view vine vote very vast vex map man mat mix miss mice",
+      "van vat vim vow view vine vote very vast vex map man mat mix miss mice"
     ],
     wordDrill: [
-      "$100", "50%", "#1", "user@email.com", "(yes)", "(no)", "R&D", "Tom&Jerry",
-      "100%!", "Win!", "$25.00", "5*5=25", "tag#dev", "id#99"
+      "van", "vat", "vim", "vow", "view", "vine", "vote", "very", "vast", "vex",
+      "map", "man", "mat", "mix", "miss", "mice", "move", "make", "more", "much",
+      "van", "vat", "vim", "vow", "view", "vine", "vote", "very", "vast", "vex",
+      "map", "man", "mat", "mix", "miss", "mice", "move", "make", "more", "much",
+      "van", "vat", "vim", "vow", "view", "vine", "vote", "very", "vast", "vex",
+      "map", "man", "mat", "mix", "miss", "mice", "move", "make", "more", "much"
     ],
     sentenceDrill: [
-      "Save 20% on all orders over $50 today!",
-      "Contact support at help@typingmagic.com for details.",
-      "The final score was 100% (an incredible result!).",
-      "Items #1 & #2 cost $45 and $90 respectively.",
-      "Use (Shift + 8) to type the asterisk (*) symbol.",
-      "Great job! You earned 100% on the #1 test."
+      "the van moves very fast past map",
+      "vim and vow make the man move",
+      "view the vine and vote for van",
+      "mice mix with the van on the map",
+      "very vast map moves past the van",
+      "the man views the vine and votes",
+      "vim makes the map very vast",
+      "van and man move very fast",
+      "mice mix with the vine on map",
+      "vote for the van and view map"
     ],
     paragraphDrill: [
-      "Special discounts apply: save 25% on any purchase above $100! Send your confirmation receipt to billing@company.org. Thank you for choosing our service (rated #1 in 2026).",
-      "In modern programming, symbols like (&), (*), ($), and (%) appear in nearly every file. Mastering them without glancing at your keyboard is what distinguishes expert typists."
+      "the van moves very fast past map as vim and vow make the man move. view the vine and vote for van while mice mix with the van on the map.",
+      "very vast map moves past the van. the man views the vine and votes. vim makes the map very vast as van and man move very fast."
     ],
     interactivePrompts: [
-      "! @ # $ % ^ & * ( ) Save 25% on $100 orders & win #1 prize!",
-      "Send email to alex@domain.com (subject: Project #42) today!",
-      "The result was 100% ($250 total) & earned a 5-star review."
+      "van vat vim vow view vine vote very vast vex",
+      "map man mat mix miss mice move make more much",
+      "van vat vim vow view vine vote very vast vex"
     ],
     miniGame: {
       id: "game-10",
-      title: "Symbol Storm",
-      description: "Pop falling symbol bubbles before they burst on the shield!",
-      words: ["$100", "50%", "#1", "user@mail.com", "(great)", "R&D", "100%!", "$25", "(bonus)", "#win"],
+      title: "VM Velocity",
+      description: "Build velocity with V and M keys!",
+      words: ["van", "vat", "vim", "vow", "view", "vine", "vote", "very", "vast", "vex", "map", "man", "mat", "mix", "miss", "mice", "move", "make", "more", "much"],
       speed: 1.45,
       durationSeconds: 50,
       bonusMultiplier: 1.5
     },
     skillsTest: {
-      title: "Symbols Mastery Test",
-      prompt: "Special announcement: Save 30% on all $150 packages today! Email us at team@magic.com (quote code #WIN2026) to claim your 100% satisfaction guarantee.",
+      title: "VM Speed Master",
+      prompt: "quick van moves very much past map as vim and vow make man move fast. view the vine and vote for van while mice mix with van on the map.",
       targetWpm: 32,
       minAccuracy: 94,
       durationSeconds: 60
     }
   },
 
-  // LESSON 11: Words & Sentences (Mixed keyboard practice)
+  // LESSON 11: + B N
   {
     id: "lesson-11",
     number: 11,
     eyebrow: "Lesson 11",
-    title: "Words & Sentences",
-    description: "Integrate letters, capitals, numbers, and punctuation in realistic real-world paragraphs and dialogues.",
-    targetKeys: ["all"],
-    fingerFocus: "Seamless full-keyboard rhythm and dynamic word-chunking",
+    title: "Adding B & N",
+    description: "The final two keys! Complete the full alphabet with B and N.",
+    targetKeys: ["a", "s", "d", "f", "g", "j", "h", "k", "l", ";", "e", "i", "r", "o", "w", "t", "u", "y", "q", "p", "z", "/", "x", ".", "c", ",", "v", "m", "b", "n"],
+    fingerFocus: "Left Index (B), Right Index (N)",
     learningTips: [
       {
-        title: "Word-chunking technique",
-        text: "Train your brain to see whole words rather than individual letters. Type common words like 'the', 'and', 'with', 'that' in continuous single fluid motions.",
-        icon: "🧠"
+        title: "Index reaches B and N",
+        text: "Left index reaches down and right from 'F' to 'B'. Right index reaches down and left from 'J' to 'N'. Always snap back to home.",
+        icon: "☝️"
       },
       {
-        title: "Maintain steady baseline tempo",
-        text: "Avoid racing on easy words and stalling on hard words. Maintain a steady, calm metronome-like typing tempo.",
-        icon: "⏱️"
+        title: "Alternate hands for smooth flow",
+        text: "Notice how words alternate naturally between left and right hands. Relax your shoulders and breathe evenly.",
+        icon: "🌊"
       },
       {
-        title: "Breath control and relaxation",
-        text: "Take slow, calm breaths. Ensure your jaw, neck, and shoulders remain relaxed throughout long typing sessions.",
-        icon: "🌬️"
+        title: "Posture check",
+        text: "Sit tall with shoulders relaxed. Feet flat on the floor. Keep elbows at a comfortable 90-degree angle.",
+        icon: "🧘"
       },
       {
-        title: "Zero-error mindset",
-        text: "When you type with 98%+ accuracy, high speed occurs naturally as a byproduct of zero backspacing.",
+        title: "The rhythm of returning home",
+        text: "After pressing any key, immediately return your finger back to its designated home-row anchor position.",
         icon: "🎯"
       }
     ],
     newKeys: [
-      { key: "mixed", finger: "All Fingers", hand: "both", tip: "Integrate all keyboard rows together.", row: "home" }
+      { key: "b", finger: "Left Index", hand: "left", tip: "Reach down and right from F.", row: "bottom" },
+      { key: "n", finger: "Right Index", hand: "right", tip: "Reach down and left from J.", row: "bottom" }
     ],
     warmups: [
-      "The quick brown fox jumps over the lazy dog 10 times.",
-      "Practice makes permanent; correct practice makes perfect.",
-      "Consistency, accuracy, rhythm, and speed (in that order).",
-      "Today is a fantastic day to type with confidence & joy."
+      "ban bat bin bit bus but buy bed bet big nap net nip nod nor now nun nut nag nab",
+      "ban bat bin bit bus but buy bed bet big nap net nip nod nor now nun nut nag nab",
+      "ban bat bin bit bus but buy bed bet big nap net nip nod nor now nun nut nag nab",
+      "ban bat bin bit bus but buy bed bet big nap net nip nod nor now nun nut nag nab"
     ],
     wordDrill: [
-      "confidence", "discipline", "excellence", "achievement", "momentum",
-      "deliberate", "frequency", "knowledge", "structure", "progressive",
-      "automatic", "navigation", "experience", "foundation", "mastery"
+      "ban", "bat", "bin", "bit", "bus", "but", "buy", "bed", "bet", "big",
+      "nap", "net", "nip", "nod", "nor", "now", "nun", "nut", "nag", "nab",
+      "ban", "bat", "bin", "bit", "bus", "but", "buy", "bed", "bet", "big",
+      "nap", "net", "nip", "nod", "nor", "now", "nun", "nut", "nag", "nab",
+      "ban", "bat", "bin", "bit", "bus", "but", "buy", "bed", "bet", "big",
+      "nap", "net", "nip", "nod", "nor", "now", "nun", "nut", "nag", "nab"
     ],
     sentenceDrill: [
-      "Deliberate practice transforms awkward keystrokes into automatic reflexes.",
-      "In 2026, touch typing remains the most valuable human-computer interface skill.",
-      "Write with clarity, edit with precision, and communicate with empathy.",
-      "A steady typist typing at 50 WPM with 99% accuracy outperforms a frantic 70 WPM typist.",
-      "Consistency across 15 minutes each day builds lasting neurological pathways."
+      "the man can ban the big bat",
+      "nap on the bed and bet on bin",
+      "big nab nabbed the bus nut",
+      "ban the nut and buy the bus",
+      "nod and nap on the big bed",
+      "the nab nabbed a big bus net",
+      "bet on the bin and buy now",
+      "big nab nabbed the bus nut",
+      "ban the big bat and nap now",
+      "the man nabbed the nut on bed"
     ],
     paragraphDrill: [
-      "Touch typing is not merely about typing quickly; it is about removing the friction between thought and expression. When your hands move effortlessly across the keys, your conscious mind is completely free to focus on creativity, logic, and problem solving.",
-      "By completing 11 lessons of structured training, you have established solid neuromuscular memory. Every key from the home row to numbers and symbols now has a dedicated finger pathway."
+      "the man can ban the big bat as nap on the bed and bet on bin. big nab nabbed the bus nut while ban the nut and buy the bus.",
+      "nod and nap on the big bed. the nab nabbed a big bus net. bet on the bin and buy now as big nab nabbed the bus nut."
     ],
     interactivePrompts: [
-      "Deliberate practice transforms conscious effort into automatic muscle memory.",
-      "When typing feels effortless, your mind is free to focus on deep creative thinking.",
-      "Consistency, precision, and calm rhythm are the true secrets of master typists."
+      "ban bat bin bit bus but buy bed bet big",
+      "nap net nip nod nor now nun nut nag nab",
+      "ban bat bin bit bus but buy bed bet big"
     ],
     miniGame: {
       id: "game-11",
-      title: "Sentence Sprint",
-      description: "Race against virtual pace ghosts by typing full sentences with steady rhythm!",
-      words: ["confidence", "discipline", "excellence", "achievement", "momentum", "deliberate", "frequency", "knowledge", "structure"],
+      title: "B N Bonanza",
+      description: "Celebrate the final keys B and N!",
+      words: ["ban", "bat", "bin", "bit", "bus", "but", "buy", "bed", "bet", "big", "nap", "net", "nip", "nod", "nor", "now", "nun", "nut", "nag", "nab"],
       speed: 1.5,
       durationSeconds: 60,
       bonusMultiplier: 1.55
     },
     skillsTest: {
-      title: "Mixed Keyboard Integration Assessment",
-      prompt: "Touch typing removes the barrier between your thoughts and the digital screen. When you type with 98% accuracy, ideas flow seamlessly. Keep your posture tall and your fingers relaxed.",
+      title: "Final Speed Challenge",
+      prompt: "the quick brown fox ban bat fast as nap on bed and bet on bin fast. big nab nabbed bus nut very fast while ban nut and buy bus very fast.",
       targetWpm: 35,
       minAccuracy: 95,
       durationSeconds: 60
